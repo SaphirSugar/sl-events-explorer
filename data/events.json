@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at": "2026-11-29T19:00:10.145314+00:00",
+  "updated_at": "2026-11-29T20:00:49.488421+00:00",
   "source": "https://secondlife.com/events/index.php?lang=en-US",
   "events": [
     {
@@ -387,6 +387,8 @@
       "url": "https://secondlife.com/my/community/events/event.php?id=9508569",
       "teleport_url": null,
       "official_category": true,
+      "image_url": "https://picture-service.secondlife.com/6f4e2d15-29bc-c4d5-f139-8999250cb18b/256x192.jpg",
+      "image_source": "official_event_photo",
       "venue_photo_checked_at": "2026-11-08T08:11:00.007598+00:00"
     },
     {
@@ -398,6 +400,8 @@
       "url": "https://secondlife.com/my/community/events/event.php?id=8035602",
       "teleport_url": null,
       "official_category": true,
+      "image_url": "https://picture-service.secondlife.com/7ed7e017-b752-d26b-7bca-635fee4f3237/256x192.jpg",
+      "image_source": "official_event_photo",
       "venue_photo_checked_at": "2026-11-29T19:02:25.265818+00:00"
     },
     {
@@ -409,6 +413,8 @@
       "url": "https://secondlife.com/my/community/events/event.php?id=9065916",
       "teleport_url": null,
       "official_category": true,
+      "image_url": "https://picture-service.secondlife.com/7ed7e017-b752-d26b-7bca-635fee4f3237/256x192.jpg",
+      "image_source": "official_event_photo",
       "venue_photo_checked_at": "2026-11-29T19:02:25.265818+00:00"
     },
     {
@@ -420,6 +426,8 @@
       "url": "https://secondlife.com/my/community/events/event.php?id=9509396",
       "teleport_url": null,
       "official_category": true,
+      "image_url": "https://picture-service.secondlife.com/01982198-24ad-1a49-d755-801d0faee979/256x192.jpg",
+      "image_source": "official_event_photo",
       "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
     },
     {
@@ -431,6 +439,8 @@
       "url": "https://secondlife.com/my/community/events/event.php?id=9511598",
       "teleport_url": null,
       "official_category": true,
+      "image_url": "https://picture-service.secondlife.com/f274c51b-1645-ec4b-1503-9b1a58a7f552/256x192.jpg",
+      "image_source": "official_event_photo",
       "venue_photo_checked_at": "2026-11-28T11:58:15.131393+00:00"
     },
     {
@@ -442,6 +452,8 @@
       "url": "https://secondlife.com/my/community/events/event.php?id=9508570",
       "teleport_url": null,
       "official_category": true,
+      "image_url": "https://picture-service.secondlife.com/6f4e2d15-29bc-c4d5-f139-8999250cb18b/256x192.jpg",
+      "image_source": "official_event_photo",
       "venue_photo_checked_at": "2026-11-08T08:11:00.007598+00:00"
     },
     {
@@ -1138,17 +1150,6 @@
       "venue_photo_checked_at": "2026-11-24T10:24:02.146627+00:00"
     },
     {
-      "title": "11:00 DJ Zan rocking your Sunday at Hard Rock Garage - HRG",
-      "starts_at": "2026-11-29T11:00:00-08:00",
-      "venue": "HRG - Hard Rock Garage - Home of Hard Rock",
-      "category": "Live DJ",
-      "description": "",
-      "url": "https://secondlife.com/my/community/events/event.php?id=9432900",
-      "teleport_url": null,
-      "official_category": true,
-      "venue_photo_checked_at": "2026-11-05T22:52:16.595307+00:00"
-    },
-    {
       "title": "DJ  BB BALDERDASH at FOGBOUND BLUES",
       "starts_at": "2026-11-29T11:00:00-08:00",
       "venue": "FogBound Blues",
@@ -1402,17 +1403,6 @@
       "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
     },
     {
-      "title": "!!!DJ SPIRIT!!!",
-      "starts_at": "2026-11-29T12:00:00-08:00",
-      "venue": "everything bimbo",
-      "category": "Nightlife & Entertainment",
-      "description": "",
-      "url": "https://secondlife.com/my/community/events/event.php?id=9503809",
-      "teleport_url": null,
-      "official_category": true,
-      "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
-    },
-    {
       "title": "**SUNDAY FORMAL - DJ WOLFIE @ SECRET LIFE LOUNGE**",
       "starts_at": "2026-11-29T12:00:00-08:00",
       "venue": "SECRET LIFE LOUNGE - Where Class Meets Erotica (since Dec 2015)",
@@ -1422,17 +1412,6 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T19:03:36.679412+00:00"
-    },
-    {
-      "title": "12:00pm KATIA LIVE at Hard Rock Garage - HRG",
-      "starts_at": "2026-11-29T12:00:00-08:00",
-      "venue": "HRG - Hard Rock Garage - Home of Hard Rock",
-      "category": "Live Music",
-      "description": "",
-      "url": "https://secondlife.com/my/community/events/event.php?id=9408698",
-      "teleport_url": null,
-      "official_category": true,
-      "venue_photo_checked_at": "2026-11-05T22:52:16.595307+00:00"
     },
     {
       "title": "12PM \"The Morning After\" w/ AMAZING DJ ALMA and BROOK",
@@ -1589,17 +1568,6 @@
       "venue_photo_checked_at": "2026-11-25T09:21:29.035375+00:00"
     },
     {
-      "title": "DJ LYRIELLE LIVE @ FUGAZI - MELODIC TECHNO & TRANCE",
-      "starts_at": "2026-11-29T12:00:00-08:00",
-      "venue": "Club Fugazi",
-      "category": "Live DJ",
-      "description": "",
-      "url": "https://secondlife.com/my/community/events/event.php?id=9509862",
-      "teleport_url": null,
-      "official_category": true,
-      "venue_photo_checked_at": "2026-11-24T10:24:02.146627+00:00"
-    },
-    {
       "title": "DJ NIKO@LOULOU BEACH RAISING THE TEMPERATURE",
       "starts_at": "2026-11-29T12:00:00-08:00",
       "venue": "LOULOU       https://www.loulou-sl.com/",
@@ -1697,17 +1665,6 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
-    },
-    {
-      "title": "JUNKYARD BLUES presents D-JANE & Host Kate Sunday 12-2 PM",
-      "starts_at": "2026-11-29T12:00:00-08:00",
-      "venue": "Junkyard Blues - 20 years of fine blues and friendly people",
-      "category": "Nightlife & Entertainment",
-      "description": "",
-      "url": "https://secondlife.com/my/community/events/event.php?id=9502787",
-      "teleport_url": null,
-      "official_category": true,
-      "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
     },
     {
       "title": "Lluis Indigo LIVE IN DUBLIN!",
@@ -12115,6 +12072,17 @@
       "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
     },
     {
+      "title": "🍂🎶 WEDNESDAY MORNING AUTUMN VIBES AT LOVE & HARMONY JAZZ WITH DJ LADY LAURA, 8AM 🎶🍂",
+      "starts_at": "2026-12-02T08:00:00-08:00",
+      "venue": "Love&Harmony Jazz Romantic Award Winning Venue",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9512185",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
+    },
+    {
       "title": "🎧 Time To Go 🕹️ Back To The 80s! 🕶️ Second Life's Heart💖 Of The 80s 🎶",
       "starts_at": "2026-12-02T08:00:00-08:00",
       "venue": "Back To The 80s Nightclub <> www.BackToThe80s.club",
@@ -12335,6 +12303,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-18T10:15:06.796490+00:00"
+    },
+    {
+      "title": "☕🎶 LOVE & HARMONY JAZZ WITH DJ MIKE DEVALLEYFIELD WEDNESDAY MORNING AT 10AM🎶☕",
+      "starts_at": "2026-12-02T10:00:00-08:00",
+      "venue": "Love&Harmony Jazz Romantic Award Winning Venue",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9512186",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
     },
     {
       "title": "✨ LET IT SNOW, LET IT GLOW! – MOBILE SNOWMAN ✨",
@@ -12794,6 +12773,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-20T11:11:26.769238+00:00"
+    },
+    {
+      "title": "🎶🍂 WEDNESDAY AUTUMN JAZZ AT LOVE & HARMONY WITH DJ THORGAL — 12 PM SLT 🍂🎶",
+      "starts_at": "2026-12-02T12:00:00-08:00",
+      "venue": "Love&Harmony Jazz Romantic Award Winning Venue",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9512187",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
     },
     {
       "title": "💃BIG DADDY'S SPINS DJ TUNES 70'S 80'S 90'S CLUB DANCE ROCK MUSIC 70S 80S 90S BIG DADDYS COUNTRY",
@@ -13377,6 +13367,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "🍂MELLOW OUT THIS AUTUMN WEDNESDAY AFTERNOON WITH DJ ALEXANDERTG AT LOVE & HARMONY FROM 3PM 🍁",
+      "starts_at": "2026-12-02T15:00:00-08:00",
+      "venue": "Love&Harmony Jazz Romantic Award Winning Venue",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9512188",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
     },
     {
       "title": "🎄 DennyMac - 3:00 PM - LIVE at the Holly Jolly Café – SL Christmas Expo 🎄",
@@ -25434,6 +25435,17 @@
       "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
     },
     {
+      "title": "12:00pm KATIA LIVE at Hard Rock Garage - HRG",
+      "starts_at": "2026-12-06T12:00:00-08:00",
+      "venue": "HRG - Hard Rock Garage - Home of Hard Rock",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9408698",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T22:52:16.595307+00:00"
+    },
+    {
       "title": "Club Numinastic Sunday's DJ lineup starts from Noon to 4PM",
       "starts_at": "2026-12-06T12:00:00-08:00",
       "venue": "Club Numinastic/Numiland",
@@ -25798,6 +25810,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-21T21:51:13.669735+00:00"
+    },
+    {
+      "title": "2:00pm Mavenn Live at Hard Rock Garage - HRG",
+      "starts_at": "2026-12-06T14:00:00-08:00",
+      "venue": "HRG - Hard Rock Garage - Home of Hard Rock",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9471106",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T22:52:16.595307+00:00"
     },
     {
       "title": "A Formal Affair -  elegant ballroom dancing with LIVE DJ",
@@ -27438,6 +27461,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "Chill Time with Sunny @WBH",
+      "starts_at": "2026-12-07T11:00:00-08:00",
+      "venue": "WBH Sunvibes Chill / World Music",
+      "category": "Miscellaneous",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9407438",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T23:09:23.458068+00:00"
     },
     {
       "title": "Corvus Blessed LIVE @ AudioHouse >>",
@@ -29347,6 +29381,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "WorldJive with Sunny @WBH",
+      "starts_at": "2026-12-08T09:00:00-08:00",
+      "venue": "WBH Sunvibes Chill / World Music",
+      "category": "Arts & Culture",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9414034",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T23:09:23.458068+00:00"
     },
     {
       "title": "♨️PURE TEMPTATION @ 𝐑𝐎𝐔𝐆𝐄 ♨️",
@@ -38941,6 +38986,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "11:00 DJ Zan rocking your Sunday at Hard Rock Garage - HRG",
+      "starts_at": "2026-12-13T11:00:00-08:00",
+      "venue": "HRG - Hard Rock Garage - Home of Hard Rock",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9432900",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T22:52:16.595307+00:00"
     },
     {
       "title": "DJ  BB BALDERDASH at FOGBOUND BLUES",
