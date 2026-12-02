@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-02T18:00:20.729442+00:00",
+  "updated_at": "2026-12-02T20:04:13.591838+00:00",
   "source": "https://secondlife.com/events/index.php?lang=en-US",
   "events": [
     {
@@ -908,17 +908,6 @@
       "venue_photo_checked_at": "2026-11-12T07:29:46.108964+00:00"
     },
     {
-      "title": "CRYPTIC HARMONY WILL AMAZE YOU AT CAFE MUSIQUE",
-      "starts_at": "2026-12-02T09:00:00-08:00",
-      "venue": "Cafe Musique",
-      "category": "Live Music",
-      "description": "",
-      "url": "https://secondlife.com/my/community/events/event.php?id=8201331",
-      "teleport_url": null,
-      "official_category": true,
-      "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
-    },
-    {
       "title": "HUMPITY HUMP  BLUES WITH DJ GIN @  FOGBOUND",
       "starts_at": "2026-12-02T09:00:00-08:00",
       "venue": "FogBound Blues",
@@ -1194,17 +1183,6 @@
       "venue_photo_checked_at": "2026-11-29T19:02:25.265818+00:00"
     },
     {
-      "title": "COME JAM WITH EVAN WILLIAMS (UTAH COWBOY) AT CAFE MUSIQUE",
-      "starts_at": "2026-12-02T11:00:00-08:00",
-      "venue": "Cafe Musique",
-      "category": "Live Music",
-      "description": "",
-      "url": "https://secondlife.com/my/community/events/event.php?id=7936155",
-      "teleport_url": null,
-      "official_category": true,
-      "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
-    },
-    {
       "title": "DJ DAVID O'Shea @LOULOU BIRDCAGE SOME TRANCE TECH VIBES!",
       "starts_at": "2026-12-02T11:00:00-08:00",
       "venue": "LOULOU       https://www.loulou-sl.com/",
@@ -1289,7 +1267,6 @@
       "description": "",
       "url": "https://secondlife.com/my/community/events/event.php?id=9478682",
       "teleport_url": null,
-      "maturity": "Unspecified",
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
     },
@@ -1314,17 +1291,6 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-12-02T15:34:47.431423+00:00"
-    },
-    {
-      "title": "Wednesday Word Inspired Poetry @ Hotel Chelsea's Coffee House",
-      "starts_at": "2026-12-02T11:00:00-08:00",
-      "venue": "Virtual Hotel Chelsea NYC - Coffee House",
-      "category": "Arts & Culture",
-      "description": "",
-      "url": "https://secondlife.com/my/community/events/event.php?id=9128218",
-      "teleport_url": null,
-      "official_category": true,
-      "venue_photo_checked_at": "2026-11-05T20:02:06.342977+00:00"
     },
     {
       "title": "✨ GILDED DREAMS & FROZEN DESIRES @ O K I Y A ✨",
@@ -1378,7 +1344,6 @@
       "description": "",
       "url": "https://secondlife.com/my/community/events/event.php?id=9488040",
       "teleport_url": null,
-      "maturity": "Unspecified",
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
     },
@@ -1544,7 +1509,6 @@
       "description": "",
       "url": "https://secondlife.com/my/community/events/event.php?id=9487862",
       "teleport_url": null,
-      "maturity": "Unspecified",
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
     },
@@ -1615,17 +1579,6 @@
       "venue_photo_checked_at": "2026-11-05T19:03:36.679412+00:00"
     },
     {
-      "title": "DJ Shel Plays Weird Al Yankovic @ Chelsea Hotel's Party in the Plaza",
-      "starts_at": "2026-12-02T12:00:00-08:00",
-      "venue": "Virtual Hotel Chelsea NYC - Plaza Galleries",
-      "category": "Live DJ",
-      "description": "",
-      "url": "https://secondlife.com/my/community/events/event.php?id=9143655",
-      "teleport_url": null,
-      "official_category": true,
-      "venue_photo_checked_at": "2026-11-05T19:03:36.679412+00:00"
-    },
-    {
       "title": "DJ Void with Hostess LadyStar @ The Void",
       "starts_at": "2026-12-02T12:00:00-08:00",
       "venue": "The Void",
@@ -1681,18 +1634,6 @@
       "venue_photo_checked_at": "2026-11-05T17:44:29.688869+00:00"
     },
     {
-      "title": "ELEVATE YOUR SENSES at THE CAGE CLUB",
-      "starts_at": "2026-12-02T12:00:00-08:00",
-      "venue": "Cage Club BDSM and D/s - Play, toys, sandbox - HIRING -",
-      "category": "Live DJ",
-      "description": "",
-      "url": "https://secondlife.com/my/community/events/event.php?id=9494016",
-      "teleport_url": null,
-      "maturity": "Unspecified",
-      "official_category": true,
-      "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
-    },
-    {
       "title": "EXPLORE THE DISTRICT | NYC VIBES. SL STYLE",
       "starts_at": "2026-12-02T12:00:00-08:00",
       "venue": "The District   https://www.facebook.com/TheDistrictSecondLife/",
@@ -1700,7 +1641,6 @@
       "description": "",
       "url": "https://secondlife.com/my/community/events/event.php?id=9478168",
       "teleport_url": null,
-      "maturity": "Unspecified",
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T20:02:06.342977+00:00"
     },
@@ -1767,7 +1707,6 @@
       "description": "",
       "url": "https://secondlife.com/my/community/events/event.php?id=9473943",
       "teleport_url": null,
-      "maturity": "Unspecified",
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
@@ -1823,7 +1762,6 @@
       "description": "",
       "url": "https://secondlife.com/my/community/events/event.php?id=9484929",
       "teleport_url": null,
-      "maturity": "Unspecified",
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T19:03:36.679412+00:00"
     },
@@ -1846,7 +1784,6 @@
       "description": "",
       "url": "https://secondlife.com/my/community/events/event.php?id=9497954",
       "teleport_url": null,
-      "maturity": "Unspecified",
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
@@ -1893,17 +1830,6 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-12-02T15:34:47.431423+00:00"
-    },
-    {
-      "title": "⭐🎵⭐ 12 PM: AMFORTE live @ The Golden Hour Club ⭐🎵⭐",
-      "starts_at": "2026-12-02T12:00:00-08:00",
-      "venue": "[The Golden Hour Club] * Live Music & Dance *",
-      "category": "Live Music",
-      "description": "",
-      "url": "https://secondlife.com/my/community/events/event.php?id=9502689",
-      "teleport_url": null,
-      "official_category": true,
-      "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
       "title": "🌙 ASTRA 🌙 COME OUT AND PLAY ✦ REAL GIRLS ONLINE ✦",
@@ -2421,6 +2347,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-26T09:19:40.264771+00:00"
+    },
+    {
+      "title": "CANCELLED SARITA TWISTED LIVE AT ROMANTICA PARK, ROMANTICA",
+      "starts_at": "2026-12-02T14:00:00-08:00",
+      "venue": "Romance Park,Dancing,,Weddings,Proposal,Love,Romantic Gardens,",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9473945",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
       "title": "Chillout Jazz with Sir Maurice @ Nat's Jazz Club",
@@ -3369,6 +3306,17 @@
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
+      "title": "DJ DANACAT @LOULOU BIRDCAGE - 🪽  LET YOUR IMAGINATION FEATHERS FLY 🪽",
+      "starts_at": "2026-12-02T16:30:00-08:00",
+      "venue": "LOULOU       https://www.loulou-sl.com/",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513622",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-02T04:35:54.967568+00:00"
+    },
+    {
       "title": "-HOP-Praise & Worship Service",
       "starts_at": "2026-12-02T17:00:00-08:00",
       "venue": "God's House of Prayer Church - Main campus",
@@ -3400,6 +3348,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
+    },
+    {
+      "title": "CANCELED - UGLY BILL - CAFE KISMET - 5 PM SLT",
+      "starts_at": "2026-12-02T17:00:00-08:00",
+      "venue": "Cafe KISMET",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9512826",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T20:02:06.342977+00:00"
     },
     {
       "title": "COME DISCOVER THE SONGS OF WES WEST AT CAFE MUSIQUE!",
@@ -3479,6 +3438,17 @@
       "venue_photo_checked_at": "2026-11-06T04:00:47.976295+00:00"
     },
     {
+      "title": "Hogan Baily @ Love Kats",
+      "starts_at": "2026-12-02T17:00:00-08:00",
+      "venue": "Love Kats II",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9419489",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-23T03:05:03.990118+00:00"
+    },
+    {
       "title": "Hump & Grind w/DJ Suff at RoseWould Plantation Sex Club, Swingers & Nude Beach",
       "starts_at": "2026-12-02T17:00:00-08:00",
       "venue": "RoseWould Plantation Sex Club, Swinger & Nude Beach Reception",
@@ -3521,6 +3491,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "Mike McAlpine Live at Bre's Place!",
+      "starts_at": "2026-12-02T17:00:00-08:00",
+      "venue": "Bre's Place!",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513600",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-02T20:07:14.567603+00:00"
     },
     {
       "title": "Montian Gilruth at 5pm at Mocha Fey",
@@ -3787,6 +3768,17 @@
       "venue_photo_checked_at": "2026-11-18T03:01:12.678115+00:00"
     },
     {
+      "title": "Bre's Place Presents NEOMAXIMUS BRANDENBURG!!!",
+      "starts_at": "2026-12-02T18:00:00-08:00",
+      "venue": "Bre's Place!",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513601",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-02T20:07:14.567603+00:00"
+    },
+    {
       "title": "CHRISTINE LIVE in VILLAINS UNDERGROUND @ 6 PM SLT",
       "starts_at": "2026-12-02T18:00:00-08:00",
       "venue": "ASHIRO CITY [ Cyberpunk RP Community] 18+",
@@ -3906,6 +3898,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-12-02T04:35:54.967568+00:00"
+    },
+    {
+      "title": "DJ LEIGH KELLY SELONA & HOST BRENT: WICKED WEDNESDAY",
+      "starts_at": "2026-12-02T18:00:00-08:00",
+      "venue": "THE HEXAGON - Femdom Community",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513557",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-02T20:07:14.567603+00:00"
     },
     {
       "title": "DJ LYKOS at The Barn Winery Winter Wonderland 6 pm",
@@ -4051,6 +4054,17 @@
       "venue_photo_checked_at": "2026-11-22T02:21:05.969062+00:00"
     },
     {
+      "title": "Kick Back and Feel the Blues w/DJ Gib & Missy @Hotlanta",
+      "starts_at": "2026-12-02T18:00:00-08:00",
+      "venue": "Hotlanta Blues",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513602",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T18:01:48.881123+00:00"
+    },
+    {
       "title": "MAVENN LIVE AT VOODOO BAYOU BLUES",
       "starts_at": "2026-12-02T18:00:00-08:00",
       "venue": "VOODOO BAYOU BLUES~ A FAMILY FRIENDLY BLUES JOINT AND MORE",
@@ -4128,6 +4142,17 @@
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
+      "title": "Selene Skyfall @ Love Kats",
+      "starts_at": "2026-12-02T18:00:00-08:00",
+      "venue": "Love Kats II",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9422771",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-23T03:05:03.990118+00:00"
+    },
+    {
       "title": "Singer Juppar @ A LITTLE HONKY TONK BAR 6-7 PM",
       "starts_at": "2026-12-02T18:00:00-08:00",
       "venue": "A LITTLE HONKY TONK BAR",
@@ -4192,6 +4217,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "Xmas Trees 2027..Sex sale Sex",
+      "starts_at": "2026-12-02T18:00:00-08:00",
+      "venue": "Windmaster Sex Furniture Orgy A-Pose 2-3-4-5-6-7-8-10 somes",
+      "category": "Commercial",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513582",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-02T20:07:14.567603+00:00"
     },
     {
       "title": "YOU'RE IN THE MIX W/ DJ SKITTS @ SAVAGES",
@@ -4469,6 +4505,17 @@
       "venue_photo_checked_at": "2026-11-30T04:28:54.501726+00:00"
     },
     {
+      "title": "CHIPPER CARVER - CAFE KISMET - 7 PM SLT",
+      "starts_at": "2026-12-02T19:00:00-08:00",
+      "venue": "Cafe KISMET",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513621",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T20:02:06.342977+00:00"
+    },
+    {
       "title": "DJ MooneWren LIVE @ Roll R Way Rink",
       "starts_at": "2026-12-02T19:00:00-08:00",
       "venue": "Roll R Way Entertainment",
@@ -4533,6 +4580,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "Djembe Dragonfire @ Love Kats",
+      "starts_at": "2026-12-02T19:00:00-08:00",
+      "venue": "Love Kats II",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9419490",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-23T03:05:03.990118+00:00"
     },
     {
       "title": "Essy's Birthday Party @ The Gallery",
@@ -5758,6 +5816,17 @@
       "venue_photo_checked_at": "2026-11-05T18:07:48.894174+00:00"
     },
     {
+      "title": "A-Pose Sex Xmas Trees sex sale sex",
+      "starts_at": "2026-12-03T06:00:00-08:00",
+      "venue": "Windmaster Sex Furniture Orgy A-Pose 2-3-4-5-6-7-8-10 somes",
+      "category": "Commercial",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513588",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-02T20:07:14.567603+00:00"
+    },
+    {
       "title": "CHRISTMAS STREET @ PURPLE'S RETREAT",
       "starts_at": "2026-12-03T06:00:00-08:00",
       "venue": "Visit Christmas Street @ Purple's Retreat",
@@ -5903,6 +5972,17 @@
       "maturity": "Unspecified",
       "official_category": true,
       "venue_photo_checked_at": "2026-11-14T21:46:10.992131+00:00"
+    },
+    {
+      "title": "🚨 DELFINA, THIS IS A PIXEL EMERGENCY! 🚨",
+      "starts_at": "2026-12-03T06:00:00-08:00",
+      "venue": "THE DELFINA CLUB. Est.2020. MUSIC & DANCE.  WINTER WONDERLAND",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513607",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-01T18:10:49.534683+00:00"
     },
     {
       "title": "DJ Lou  Brings BLUES TO FOGBOUND",
@@ -6081,6 +6161,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-27T12:06:48.825626+00:00"
+    },
+    {
+      "title": "CRYPTIC HARMONY'S Rez Day Party!",
+      "starts_at": "2026-12-03T09:00:00-08:00",
+      "venue": "Harmony Alley",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513597",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-02T20:07:14.567603+00:00"
     },
     {
       "title": "JALANCASTER BRINGS BRAZILLIAN ROOTS AND A GLOBAL SOUND TO CAFE MUSIQUE",
@@ -6962,6 +7053,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "🌼✌️ ONE HIT WONDERS OF THE 70s! ✌️🌼",
+      "starts_at": "2026-12-03T13:00:00-08:00",
+      "venue": "The Atrium Club",
+      "category": "Nightlife & Entertainment",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9512031",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-29T10:58:55.786858+00:00"
     },
     {
       "title": "🎄 Lisa Brune- 1:00 PM - LIVE at the Holly Jolly Café – SL Christmas Expo 🎄",
@@ -9716,6 +9818,17 @@
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
+      "title": "Naughty 2027 Xmas Trees sex sale sex",
+      "starts_at": "2026-12-04T06:00:00-08:00",
+      "venue": "Windmaster Sex Furniture Orgy A-Pose 2-3-4-5-6-7-8-10 somes",
+      "category": "Commercial",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513598",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-02T20:07:14.567603+00:00"
+    },
+    {
       "title": "WBH Illusion Pavilion",
       "starts_at": "2026-12-04T06:00:00-08:00",
       "venue": "WBH Illusion Pavilion",
@@ -10370,6 +10483,28 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T18:01:48.881123+00:00"
+    },
+    {
+      "title": "A CELEBRATION OF MAGGIE + A.C.S. FUND RAISER @ JUICI LU's 12 PM",
+      "starts_at": "2026-12-04T12:00:00-08:00",
+      "venue": "JUICI Lu's music Club @ D'Legs",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9379140",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T20:02:06.342977+00:00"
+    },
+    {
+      "title": "Art Exhibit \" Amor Tenebris 3 \"  .: PsyGallery :.",
+      "starts_at": "2026-12-04T12:00:00-08:00",
+      "venue": ".: PsyGallery :.   /    .: PsyLounge :.",
+      "category": "Arts & Culture",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513594",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
     },
     {
       "title": "Arvi live at The Dawn Star",
@@ -11866,6 +12001,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-27T21:06:35.632409+00:00"
+    },
+    {
+      "title": "DJ ETEO'S CRAZY ASYLUM PARTY @ THE HEXAGON - Femdom Community",
+      "starts_at": "2026-12-04T17:00:00-08:00",
+      "venue": "THE HEXAGON - Femdom Community",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513569",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-02T20:07:14.567603+00:00"
     },
     {
       "title": "DJ Gin's Canadian Faves @ The Canadian Club Lodge!",
@@ -17833,6 +17979,17 @@
       "venue_photo_checked_at": "2026-11-05T22:52:16.595307+00:00"
     },
     {
+      "title": "Art Exhibit \"New End\" by Prins  .: PsyGallery :.",
+      "starts_at": "2026-12-06T12:00:00-08:00",
+      "venue": ".: PsyGallery :.   /    .: PsyLounge :.",
+      "category": "Arts & Culture",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513589",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
+    },
+    {
       "title": "Club Numinastic Sunday's DJ lineup starts from Noon to 4PM",
       "starts_at": "2026-12-06T12:00:00-08:00",
       "venue": "Club Numinastic/Numiland",
@@ -18054,6 +18211,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-10T20:01:04.988523+00:00"
+    },
+    {
+      "title": "~ SEMINA LIVE AT LUTZ CITY OF TEMPLEMORE ~",
+      "starts_at": "2026-12-06T12:00:00-08:00",
+      "venue": "Lutz City of Templemore  [https://flic.kr/g/GetRW Flickr]",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513583",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-02T20:07:14.567603+00:00"
     },
     {
       "title": "♫ Eric Steffensen & Friends @The StreamTeam Annual Holiday Event/Streaming Falls 12 pm",
@@ -18298,6 +18466,17 @@
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
+      "title": "~ VETO RUBAS LIVE AT LUTZ CITY OF TEMPLEMORE ~",
+      "starts_at": "2026-12-06T13:00:00-08:00",
+      "venue": "Lutz City of Templemore  [https://flic.kr/g/GetRW Flickr]",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513584",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-02T20:07:14.567603+00:00"
+    },
+    {
       "title": "♫ Jak @The Stream Team Annual Holiday Event/Streaming Falls  1 pm",
       "starts_at": "2026-12-06T13:00:00-08:00",
       "venue": "Streaming Falls",
@@ -18516,6 +18695,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "~ LISA BRUNE & IVY FADEL LIVE AT LUTZ CITY OF TEMPLEMORE ~",
+      "starts_at": "2026-12-06T14:00:00-08:00",
+      "venue": "Lutz City of Templemore  [https://flic.kr/g/GetRW Flickr]",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513585",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-02T20:07:14.567603+00:00"
     },
     {
       "title": "♫ Maximillion Kleene & Friends@ The Stream Team Annual Holiday Event/Streaming Falls  2 pm",
@@ -20916,6 +21106,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-21T11:54:19.945995+00:00"
+    },
+    {
+      "title": "Rock Party DJ DAVID at Juici Lu's Music Club 12-2PM",
+      "starts_at": "2026-12-07T13:00:00-08:00",
+      "venue": "JUICI Lu's music Club @ D'Legs",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9503918",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T20:02:06.342977+00:00"
     },
     {
       "title": "SUBWOOFER SUBMISSION \"Ice play\" DJ Lara @ The Twisted Orchid Fetish & BDSM Club",
@@ -25448,6 +25649,17 @@
       "venue_photo_checked_at": "2026-11-12T07:29:46.108964+00:00"
     },
     {
+      "title": "CRYPTIC HARMONY WILL AMAZE YOU AT CAFE MUSIQUE",
+      "starts_at": "2026-12-09T09:00:00-08:00",
+      "venue": "Cafe Musique",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=8201331",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
       "title": "HUMPITY HUMP  BLUES WITH DJ GIN @  FOGBOUND",
       "starts_at": "2026-12-09T09:00:00-08:00",
       "venue": "FogBound Blues",
@@ -25637,6 +25849,17 @@
       "venue_photo_checked_at": "2026-11-08T08:11:00.007598+00:00"
     },
     {
+      "title": "COME JAM WITH EVAN WILLIAMS (UTAH COWBOY) AT CAFE MUSIQUE",
+      "starts_at": "2026-12-09T11:00:00-08:00",
+      "venue": "Cafe Musique",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=7936155",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
       "title": "DJ Madison live at The Dawn Star",
       "starts_at": "2026-12-09T11:00:00-08:00",
       "venue": "The Dawn Star",
@@ -25680,6 +25903,17 @@
       "maturity": "Unspecified",
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
+    },
+    {
+      "title": "Wednesday Word Inspired Poetry @ Hotel Chelsea's Coffee House",
+      "starts_at": "2026-12-09T11:00:00-08:00",
+      "venue": "Virtual Hotel Chelsea NYC - Coffee House",
+      "category": "Arts & Culture",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9128218",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T20:02:06.342977+00:00"
     },
     {
       "title": "💃🌹 TANGO TAG @ HIDDEN LANTERN - DJ FRANK LAX 🌹💃",
@@ -26019,6 +26253,17 @@
     },
     {
       "title": "Dj Rain -                - Wednesday     .: PsyLounge :.",
+      "starts_at": "2026-12-09T13:00:00-08:00",
+      "venue": ".: PsyGallery :.   /    .: PsyLounge :.",
+      "category": "Nightlife & Entertainment",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9487578",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
+    },
+    {
+      "title": "Dj Rain - Burlesque Mix / Swing- Wednesdays    .: PsyLounge :.",
       "starts_at": "2026-12-09T13:00:00-08:00",
       "venue": ".: PsyGallery :.   /    .: PsyLounge :.",
       "category": "Nightlife & Entertainment",
@@ -26812,6 +27057,17 @@
       "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
     },
     {
+      "title": "DJ LEIGH KELLY SELONA & HOST BRENT: WICKED WEDNESDAY",
+      "starts_at": "2026-12-09T18:00:00-08:00",
+      "venue": "THE HEXAGON - Femdom Community",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513558",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-02T20:07:14.567603+00:00"
+    },
+    {
       "title": "DJ RICK & HOST SUNNY LIVE @ SOUTHERN SWING!",
       "starts_at": "2026-12-09T18:00:00-08:00",
       "venue": "Southern Swing Country Club",
@@ -27549,6 +27805,17 @@
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
+      "title": "SnowGlobe - life-sized - along with free daily advent gift!",
+      "starts_at": "2026-12-09T21:30:00-08:00",
+      "venue": "4096 Parcel for rent - 999 / week  MUSIC region",
+      "category": "Arts & Culture",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513604",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-02T20:07:14.567603+00:00"
+    },
+    {
       "title": "DJ BEARY @ MUDDY'S STARTING AT 10 PM SLT",
       "starts_at": "2026-12-09T22:00:00-08:00",
       "venue": "Muddy's Music Cafe & Radio (PG) Where Everyone Knows Your Name",
@@ -27980,6 +28247,17 @@
       "maturity": "Unspecified",
       "official_category": true,
       "venue_photo_checked_at": "2026-11-14T21:46:10.992131+00:00"
+    },
+    {
+      "title": "🚨 DELFINA, THIS IS A PIXEL EMERGENCY! 🚨",
+      "starts_at": "2026-12-10T06:00:00-08:00",
+      "venue": "THE DELFINA CLUB. Est.2020. MUSIC & DANCE.  WINTER WONDERLAND",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513608",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-01T18:10:49.534683+00:00"
     },
     {
       "title": "DJ Lou  Brings BLUES TO FOGBOUND",
@@ -30338,6 +30616,17 @@
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
+      "title": "Rock Party DJ DAVID at Juici Lu's Music Club 10AM-12PM",
+      "starts_at": "2026-12-11T10:00:00-08:00",
+      "venue": "D'Legs ZIGGY'S ZEN GARDEN - dedicated to David Bowie",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513606",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-02T20:07:14.567603+00:00"
+    },
+    {
       "title": "SL'S BIGGEST ROCK SHOW DJ ANGELOS AT THE PURRL'S CHAMPAGNE BEACH & MERMAID COVE",
       "starts_at": "2026-12-11T10:00:00-08:00",
       "venue": "The Purrl's Champagne Beach, Winter Wonderland Ballroom",
@@ -30480,6 +30769,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "Art Exhibit \" Amor Tenebris 3 \"  .: PsyGallery :.",
+      "starts_at": "2026-12-11T12:00:00-08:00",
+      "venue": ".: PsyGallery :.   /    .: PsyLounge :.",
+      "category": "Arts & Culture",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513595",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
     },
     {
       "title": "Custom Photo / texture editing, Profile, wedding, family, pets. Almost anything possible",
@@ -31272,6 +31572,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "DJ ETEO'S CRAZY ASYLUM PARTY @ THE HEXAGON - Femdom Community",
+      "starts_at": "2026-12-11T17:00:00-08:00",
+      "venue": "THE HEXAGON - Femdom Community",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513570",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-02T20:07:14.567603+00:00"
     },
     {
       "title": "DJ Gin's Canadian Faves @ The Canadian Club Lodge!",
@@ -35211,6 +35522,17 @@
       "maturity": "Unspecified",
       "official_category": true,
       "venue_photo_checked_at": "2026-11-06T01:25:16.478819+00:00"
+    },
+    {
+      "title": "Art Exhibit \"New End\" by Prins  .: PsyGallery :.",
+      "starts_at": "2026-12-13T12:00:00-08:00",
+      "venue": ".: PsyGallery :.   /    .: PsyLounge :.",
+      "category": "Arts & Culture",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513590",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
     },
     {
       "title": "Club Numinastic Sunday's DJ lineup starts from Noon to 4PM",
@@ -40054,6 +40376,17 @@
       "venue_photo_checked_at": "2026-11-18T10:15:06.796490+00:00"
     },
     {
+      "title": "11AM ANNI MARTIN SINGS TODAY AT THE SHEWORTHY",
+      "starts_at": "2026-12-16T11:00:00-08:00",
+      "venue": "The Sheworthy",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9506989",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
+    },
+    {
       "title": "DJ Migsy's 🐫 Hump Day Mix 🐫 Is Cruising 🕹️ Back To The 80s! 🕶️",
       "starts_at": "2026-12-16T11:00:00-08:00",
       "venue": "Back To The 80s Nightclub <> www.BackToThe80s.club",
@@ -40424,6 +40757,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "🎵JO BIG 🎵 at LES COPAINS ENCORE",
+      "starts_at": "2026-12-16T13:00:00-08:00",
+      "venue": "LES COPAINS ENCORE",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513581",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-02T20:07:14.567603+00:00"
     },
     {
       "title": "♬STIXX EXPERIENCE IS LIVE🎸BRING A FRIEND🕺💃WHERE EVERYONE KNOWS YOUR NAME",
@@ -40965,6 +41309,17 @@
       "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
     },
     {
+      "title": "DJ LEIGH KELLY SELONA & HOST BRENT: WICKED WEDNESDAY",
+      "starts_at": "2026-12-16T18:00:00-08:00",
+      "venue": "THE HEXAGON - Femdom Community",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513559",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-02T20:07:14.567603+00:00"
+    },
+    {
       "title": "DJ SHAWN rocks Dassani's at Gull's Wing, 6-8 PM SLT",
       "starts_at": "2026-12-16T18:00:00-08:00",
       "venue": "Dassani's at Gull's Wing Marina",
@@ -41458,6 +41813,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "SnowGlobe - life-sized - along with free daily advent gift!",
+      "starts_at": "2026-12-16T21:30:00-08:00",
+      "venue": "4096 Parcel for rent - 999 / week  MUSIC region",
+      "category": "Arts & Culture",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513605",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-02T20:07:14.567603+00:00"
     },
     {
       "title": "DJ BEARY @ MUDDY'S STARTING AT 10 PM SLT",
@@ -43401,6 +43767,17 @@
       "venue_photo_checked_at": "2026-11-05T17:44:29.688869+00:00"
     },
     {
+      "title": "Art Exhibit \" Amor Tenebris 3 \"  .: PsyGallery :.",
+      "starts_at": "2026-12-18T12:00:00-08:00",
+      "venue": ".: PsyGallery :.   /    .: PsyLounge :.",
+      "category": "Arts & Culture",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513596",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
+    },
+    {
       "title": "COME JOIN OUR FRIDAY PARTY WITH DJ OLIVER",
       "starts_at": "2026-12-18T12:00:00-08:00",
       "venue": "Muddy's Music Cafe & Radio (PG) Where Everyone Knows Your Name",
@@ -43841,6 +44218,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "DJ ETEO'S CRAZY ASYLUM PARTY @ THE HEXAGON - Femdom Community",
+      "starts_at": "2026-12-18T17:00:00-08:00",
+      "venue": "THE HEXAGON - Femdom Community",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513571",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-02T20:07:14.567603+00:00"
     },
     {
       "title": "DJ Gin's Canadian Faves @ The Canadian Club Lodge!",
@@ -46626,6 +47014,17 @@
       "venue_photo_checked_at": "2026-11-30T15:19:00.875471+00:00"
     },
     {
+      "title": "Art Exhibit \"New End\" by Prins  .: PsyGallery :.",
+      "starts_at": "2026-12-20T12:00:00-08:00",
+      "venue": ".: PsyGallery :.   /    .: PsyLounge :.",
+      "category": "Arts & Culture",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513591",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
+    },
+    {
       "title": "Club Numinastic Sunday's DJ lineup starts from Noon to 4PM",
       "starts_at": "2026-12-20T12:00:00-08:00",
       "venue": "Club Numinastic/Numiland",
@@ -49280,6 +49679,17 @@
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
+      "title": "The Space Cadets Live @ Mystery",
+      "starts_at": "2026-12-22T13:00:00-08:00",
+      "venue": "Mystery @ Olberlos",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513609",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
+    },
+    {
       "title": "~~ JEFFAH ~~ @  LOVE HEAVEN live music 1 pm slt",
       "starts_at": "2026-12-22T13:00:00-08:00",
       "venue": "Love Heaven",
@@ -51224,6 +51634,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "DJ LEIGH KELLY SELONA & HOST BRENT: WICKED WEDNESDAY",
+      "starts_at": "2026-12-23T18:00:00-08:00",
+      "venue": "THE HEXAGON - Femdom Community",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513560",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-02T20:07:14.567603+00:00"
     },
     {
       "title": "Host Pick Event @ Club Carnage",
@@ -53257,6 +53678,17 @@
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
+      "title": "DJ ETEO'S CRAZY ASYLUM PARTY @ THE HEXAGON - Femdom Community",
+      "starts_at": "2026-12-25T17:00:00-08:00",
+      "venue": "THE HEXAGON - Femdom Community",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513572",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-02T20:07:14.567603+00:00"
+    },
+    {
       "title": "DJ Gin's Canadian Faves @ The Canadian Club Lodge!",
       "starts_at": "2026-12-25T17:00:00-08:00",
       "venue": "Canadian Club Lodge, Canada",
@@ -55101,6 +55533,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-30T15:19:00.875471+00:00"
+    },
+    {
+      "title": "Art Exhibit \"New End\" by Prins  .: PsyGallery :.",
+      "starts_at": "2026-12-27T12:00:00-08:00",
+      "venue": ".: PsyGallery :.   /    .: PsyLounge :.",
+      "category": "Arts & Culture",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513592",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
     },
     {
       "title": "Club Numinastic Sunday's DJ lineup starts from Noon to 4PM",
@@ -57074,6 +57517,17 @@
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
+      "title": "The Space Cadets Live @ Mystery",
+      "starts_at": "2026-12-29T13:00:00-08:00",
+      "venue": "Mystery @ Olberlos",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513610",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
+    },
+    {
       "title": "-HOP-Tuesday Afternoon Bible Study/Discipleship",
       "starts_at": "2026-12-29T14:00:00-08:00",
       "venue": "God's House of Prayer Church - Main campus",
@@ -57865,6 +58319,17 @@
       "venue_photo_checked_at": "2026-11-30T18:15:16.886483+00:00"
     },
     {
+      "title": "11AM ANNI MARTIN SINGS TODAY AT THE SHEWORTHY",
+      "starts_at": "2026-12-30T11:00:00-08:00",
+      "venue": "The Sheworthy",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9506994",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
+    },
+    {
       "title": "💃🌹 TANGO TAG @ HIDDEN LANTERN - DJ FRANK LAX 🌹💃",
       "starts_at": "2026-12-30T11:00:00-08:00",
       "venue": "Sinners Truck Stop & Space Station - GTFO Hub // Velvet House",
@@ -58370,6 +58835,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "DJ LEIGH KELLY SELONA & HOST BRENT: WICKED WEDNESDAY",
+      "starts_at": "2026-12-30T18:00:00-08:00",
+      "venue": "THE HEXAGON - Femdom Community",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513561",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-02T20:07:14.567603+00:00"
     },
     {
       "title": "GRACE LOUDON LIVE! @MUMBLING GOAT BASEMENT 6pm SLT",
@@ -59983,6 +60459,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "DJ ETEO'S CRAZY ASYLUM PARTY @ THE HEXAGON - Femdom Community",
+      "starts_at": "2027-01-01T17:00:00-08:00",
+      "venue": "THE HEXAGON - Femdom Community",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513573",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-02T20:07:14.567603+00:00"
     },
     {
       "title": "DJ Gin's Canadian Faves @ The Canadian Club Lodge!",
@@ -64018,6 +64505,17 @@
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
+      "title": "DJ LEIGH KELLY SELONA & HOST BRENT: WICKED WEDNESDAY",
+      "starts_at": "2027-01-06T18:00:00-08:00",
+      "venue": "THE HEXAGON - Femdom Community",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513562",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-02T20:07:14.567603+00:00"
+    },
+    {
       "title": "Host Pick Event @ Club Carnage",
       "starts_at": "2027-01-06T18:00:00-08:00",
       "venue": "Club Carnage Est. 2005",
@@ -65012,6 +65510,17 @@
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
+      "title": "The Space Cadets Live @ Mystery",
+      "starts_at": "2027-01-08T13:00:00-08:00",
+      "venue": "Mystery @ Olberlos",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513611",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
+    },
+    {
       "title": "****♥FRIDAY NIGHT PARTY AT ONE NYTE STAND♥****",
       "starts_at": "2027-01-08T14:00:00-08:00",
       "venue": "One Nyte Stand",
@@ -65135,6 +65644,17 @@
       "maturity": "Unspecified",
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "DJ ETEO'S CRAZY ASYLUM PARTY @ THE HEXAGON - Femdom Community",
+      "starts_at": "2027-01-08T17:00:00-08:00",
+      "venue": "THE HEXAGON - Femdom Community",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513574",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-02T20:07:14.567603+00:00"
     },
     {
       "title": "DJ Gin's Canadian Faves @ The Canadian Club Lodge!",
@@ -68486,6 +69006,17 @@
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
+      "title": "DJ LEIGH KELLY SELONA & HOST BRENT: WICKED WEDNESDAY",
+      "starts_at": "2027-01-13T18:00:00-08:00",
+      "venue": "THE HEXAGON - Femdom Community",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513563",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-02T20:07:14.567603+00:00"
+    },
+    {
       "title": "Host Pick Event @ Club Carnage",
       "starts_at": "2027-01-13T18:00:00-08:00",
       "venue": "Club Carnage Est. 2005",
@@ -69241,6 +69772,17 @@
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
+      "title": "The Space Cadets Live @ Mystery",
+      "starts_at": "2027-01-15T13:00:00-08:00",
+      "venue": "Mystery @ Olberlos",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513612",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
+    },
+    {
       "title": "****♥FRIDAY NIGHT PARTY AT ONE NYTE STAND♥****",
       "starts_at": "2027-01-15T14:00:00-08:00",
       "venue": "One Nyte Stand",
@@ -69353,6 +69895,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-10T01:10:28.453093+00:00"
+    },
+    {
+      "title": "DJ ETEO'S CRAZY ASYLUM PARTY @ THE HEXAGON - Femdom Community",
+      "starts_at": "2027-01-15T17:00:00-08:00",
+      "venue": "THE HEXAGON - Femdom Community",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513575",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-02T20:07:14.567603+00:00"
     },
     {
       "title": "DJ Gin's Canadian Faves @ The Canadian Club Lodge!",
@@ -72118,6 +72671,17 @@
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
+      "title": "DJ LEIGH KELLY SELONA & HOST BRENT: WICKED WEDNESDAY",
+      "starts_at": "2027-01-20T18:00:00-08:00",
+      "venue": "THE HEXAGON - Femdom Community",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513564",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-02T20:07:14.567603+00:00"
+    },
+    {
       "title": "Host Pick Event @ Club Carnage",
       "starts_at": "2027-01-20T18:00:00-08:00",
       "venue": "Club Carnage Est. 2005",
@@ -72719,6 +73283,17 @@
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
+      "title": "The Space Cadets Live @ Mystery",
+      "starts_at": "2027-01-22T13:00:00-08:00",
+      "venue": "Mystery @ Olberlos",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513613",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
+    },
+    {
       "title": "****♥FRIDAY NIGHT PARTY AT ONE NYTE STAND♥****",
       "starts_at": "2027-01-22T14:00:00-08:00",
       "venue": "One Nyte Stand",
@@ -72842,6 +73417,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-10T01:10:28.453093+00:00"
+    },
+    {
+      "title": "DJ ETEO'S CRAZY ASYLUM PARTY @ THE HEXAGON - Femdom Community",
+      "starts_at": "2027-01-22T17:00:00-08:00",
+      "venue": "THE HEXAGON - Femdom Community",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513576",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-02T20:07:14.567603+00:00"
     },
     {
       "title": "Eric Steffensen Live @ Hotel Chelsea",
@@ -75211,6 +75797,17 @@
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
+      "title": "DJ LEIGH KELLY SELONA & HOST BRENT: WICKED WEDNESDAY",
+      "starts_at": "2027-01-27T18:00:00-08:00",
+      "venue": "THE HEXAGON - Femdom Community",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513565",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-02T20:07:14.567603+00:00"
+    },
+    {
       "title": "Host Pick Event @ Club Carnage",
       "starts_at": "2027-01-27T18:00:00-08:00",
       "venue": "Club Carnage Est. 2005",
@@ -75695,6 +76292,17 @@
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
+      "title": "The Space Cadets Live @ Mystery",
+      "starts_at": "2027-01-29T13:00:00-08:00",
+      "venue": "Mystery @ Olberlos",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513614",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
+    },
+    {
       "title": "****♥FRIDAY NIGHT PARTY AT ONE NYTE STAND♥****",
       "starts_at": "2027-01-29T14:00:00-08:00",
       "venue": "One Nyte Stand",
@@ -75784,6 +76392,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-10T01:10:28.453093+00:00"
+    },
+    {
+      "title": "DJ ETEO'S CRAZY ASYLUM PARTY @ THE HEXAGON - Femdom Community",
+      "starts_at": "2027-01-29T17:00:00-08:00",
+      "venue": "THE HEXAGON - Femdom Community",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513577",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-02T20:07:14.567603+00:00"
     },
     {
       "title": "❤️ Mental Health Support Group ❤️",
@@ -77702,6 +78321,17 @@
       "venue_photo_checked_at": "2026-12-02T04:35:54.967568+00:00"
     },
     {
+      "title": "DJ LEIGH KELLY SELONA & HOST BRENT: WICKED WEDNESDAY",
+      "starts_at": "2027-02-03T18:00:00-08:00",
+      "venue": "THE HEXAGON - Femdom Community",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513566",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-02T20:07:14.567603+00:00"
+    },
+    {
       "title": "Host Pick Event @ Club Carnage",
       "starts_at": "2027-02-03T18:00:00-08:00",
       "venue": "Club Carnage Est. 2005",
@@ -78054,6 +78684,17 @@
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
+      "title": "The Space Cadets Live @ Mystery",
+      "starts_at": "2027-02-05T13:00:00-08:00",
+      "venue": "Mystery @ Olberlos",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513615",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
+    },
+    {
       "title": "~~ Helena Navarita~~ @  LOVE HEAVEN  1 pm slt",
       "starts_at": "2027-02-05T13:00:00-08:00",
       "venue": "Love Heaven",
@@ -78151,6 +78792,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-10T01:10:28.453093+00:00"
+    },
+    {
+      "title": "DJ ETEO'S CRAZY ASYLUM PARTY @ THE HEXAGON - Femdom Community",
+      "starts_at": "2027-02-05T17:00:00-08:00",
+      "venue": "THE HEXAGON - Femdom Community",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513578",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-02T20:07:14.567603+00:00"
     },
     {
       "title": "❤️ Mental Health Support Group ❤️",
@@ -79594,6 +80246,17 @@
       "venue_photo_checked_at": "2026-12-02T04:35:54.967568+00:00"
     },
     {
+      "title": "DJ LEIGH KELLY SELONA & HOST BRENT: WICKED WEDNESDAY",
+      "starts_at": "2027-02-10T18:00:00-08:00",
+      "venue": "THE HEXAGON - Femdom Community",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513567",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-02T20:07:14.567603+00:00"
+    },
+    {
       "title": "Host Pick Event @ Club Carnage",
       "starts_at": "2027-02-10T18:00:00-08:00",
       "venue": "Club Carnage Est. 2005",
@@ -79847,6 +80510,17 @@
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
+      "title": "The Space Cadets Live @ Mystery",
+      "starts_at": "2027-02-12T13:00:00-08:00",
+      "venue": "Mystery @ Olberlos",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513616",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
+    },
+    {
       "title": "****♥FRIDAY NIGHT PARTY AT ONE NYTE STAND♥****",
       "starts_at": "2027-02-12T14:00:00-08:00",
       "venue": "One Nyte Stand",
@@ -79911,6 +80585,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-10T01:10:28.453093+00:00"
+    },
+    {
+      "title": "DJ ETEO'S CRAZY ASYLUM PARTY @ THE HEXAGON - Femdom Community",
+      "starts_at": "2027-02-12T17:00:00-08:00",
+      "venue": "THE HEXAGON - Femdom Community",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513579",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-02T20:07:14.567603+00:00"
     },
     {
       "title": "Carnage is Likin' Latex @ Club Carnage",
@@ -80815,6 +81500,17 @@
       "venue_photo_checked_at": "2026-12-02T04:35:54.967568+00:00"
     },
     {
+      "title": "DJ LEIGH KELLY SELONA & HOST BRENT: WICKED WEDNESDAY",
+      "starts_at": "2027-02-17T18:00:00-08:00",
+      "venue": "THE HEXAGON - Femdom Community",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513568",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-02T20:07:14.567603+00:00"
+    },
+    {
       "title": "Host Pick Event @ Club Carnage",
       "starts_at": "2027-02-17T18:00:00-08:00",
       "venue": "Club Carnage Est. 2005",
@@ -81002,6 +81698,17 @@
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
+      "title": "The Space Cadets Live @ Mystery",
+      "starts_at": "2027-02-19T13:00:00-08:00",
+      "venue": "Mystery @ Olberlos",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513617",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
+    },
+    {
       "title": "Finally Friday! DJ Angie ROCKS at The Delfina Club!",
       "starts_at": "2027-02-19T14:00:00-08:00",
       "venue": "THE DELFINA CLUB. MUSIC & DANCE. Est.2020.    Partly PBR.",
@@ -81055,6 +81762,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-10T01:10:28.453093+00:00"
+    },
+    {
+      "title": "DJ ETEO'S CRAZY ASYLUM PARTY @ THE HEXAGON - Femdom Community",
+      "starts_at": "2027-02-19T17:00:00-08:00",
+      "venue": "THE HEXAGON - Femdom Community",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513580",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-02T20:07:14.567603+00:00"
     },
     {
       "title": "Carnage is Likin' Latex @ Club Carnage",
@@ -81737,6 +82455,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "The Space Cadets Live @ Mystery",
+      "starts_at": "2027-02-26T13:00:00-08:00",
+      "venue": "Mystery @ Olberlos",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513618",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
     },
     {
       "title": "KATIA LIVE AT ROMANTICA PARK, ROMANTICA",
