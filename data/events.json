@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-05T09:00:01.907793+00:00",
+  "updated_at": "2026-12-05T17:56:43.456838+00:00",
   "source": "https://secondlife.com/events/index.php?lang=en-US",
   "events": [
     {
@@ -218,9 +218,9 @@
       "url": "https://secondlife.com/my/community/events/event.php?id=7995156",
       "teleport_url": null,
       "official_category": true,
-      "venue_photo_checked_at": "2026-11-05T17:44:29.688869+00:00",
       "image_url": "https://picture-service.secondlife.com/c370e208-ac10-8218-7e12-2f5824979639/256x192.jpg",
-      "image_source": "official_event_photo"
+      "image_source": "official_event_photo",
+      "venue_photo_checked_at": "2026-11-05T17:44:29.688869+00:00"
     },
     {
       "title": "DJS @ WATERMELON SUGAR CLUB",
@@ -231,9 +231,9 @@
       "url": "https://secondlife.com/my/community/events/event.php?id=9510112",
       "teleport_url": null,
       "official_category": true,
-      "venue_photo_checked_at": "2026-11-14T21:46:10.992131+00:00",
       "image_url": "https://picture-service.secondlife.com/02f88a18-d57e-27d2-cc7a-527190d6f0ce/256x192.jpg",
-      "image_source": "official_event_photo"
+      "image_source": "official_event_photo",
+      "venue_photo_checked_at": "2026-11-14T21:46:10.992131+00:00"
     },
     {
       "title": "MUDDY'S  AUSTRALIAN DYNAMIC DUO   DJ TOOHEY & JP 2 TO 4 A.M.",
@@ -243,23 +243,10 @@
       "description": "",
       "url": "https://secondlife.com/my/community/events/event.php?id=9489320",
       "teleport_url": null,
-      "maturity": "Unspecified",
       "official_category": true,
-      "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00",
       "image_url": "https://picture-service.secondlife.com/c7da5208-ba1c-d88b-0bbb-1540e49fa017/256x192.jpg",
-      "image_source": "official_event_photo"
-    },
-    {
-      "title": "3am. JPeabody live @ Alley Catz Club",
-      "starts_at": "2026-12-05T03:00:00-08:00",
-      "venue": "ACC/AML Alley Catz Club https://jpeabody.org/",
-      "category": "Live Music",
-      "description": "",
-      "url": "https://secondlife.com/my/community/events/event.php?id=9497238",
-      "teleport_url": null,
-      "maturity": "Unspecified",
-      "official_category": true,
-      "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
+      "image_source": "official_event_photo",
+      "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
       "title": "::: 3:00AM ANARAE SHIN LIVE @ THE RAFT",
@@ -270,9 +257,9 @@
       "url": "https://secondlife.com/my/community/events/event.php?id=9300310",
       "teleport_url": null,
       "official_category": true,
-      "venue_photo_checked_at": "2026-11-05T17:44:29.688869+00:00",
       "image_url": "https://picture-service.secondlife.com/ffaba1a5-18ca-a89b-1704-f87fad200456/256x192.jpg",
-      "image_source": "official_event_photo"
+      "image_source": "official_event_photo",
+      "venue_photo_checked_at": "2026-11-05T17:44:29.688869+00:00"
     },
     {
       "title": "💎 PLATINUM PLEASURES @ [ROUGE] 💎",
@@ -283,9 +270,9 @@
       "url": "https://secondlife.com/my/community/events/event.php?id=9510408",
       "teleport_url": null,
       "official_category": true,
-      "venue_photo_checked_at": "2026-11-08T08:11:00.007598+00:00",
       "image_url": "https://picture-service.secondlife.com/6f4e2d15-29bc-c4d5-f139-8999250cb18b/256x192.jpg",
-      "image_source": "official_event_photo"
+      "image_source": "official_event_photo",
+      "venue_photo_checked_at": "2026-11-08T08:11:00.007598+00:00"
     },
     {
       "title": "🟢⭐🟢▶ 3am EDDIE SANTILLO  ROCKIN' LIVE @ ~*SPIRIT OF THE OUTBACK*~",
@@ -296,9 +283,9 @@
       "url": "https://secondlife.com/my/community/events/event.php?id=8738391",
       "teleport_url": null,
       "official_category": true,
-      "venue_photo_checked_at": "2026-12-02T07:31:59.104332+00:00",
       "image_url": "https://picture-service.secondlife.com/7ed7e017-b752-d26b-7bca-635fee4f3237/256x192.jpg",
-      "image_source": "official_event_photo"
+      "image_source": "official_event_photo",
+      "venue_photo_checked_at": "2026-12-02T07:31:59.104332+00:00"
     },
     {
       "title": "🔴▶▶ 2nd Half ::: EDDIE SANTILLO ::: 3.30 AM LIVE @ 2nd Half ~*SPIRIT OF THE OUTBACK*~",
@@ -309,22 +296,9 @@
       "url": "https://secondlife.com/my/community/events/event.php?id=9078090",
       "teleport_url": null,
       "official_category": true,
-      "venue_photo_checked_at": "2026-12-02T07:31:59.104332+00:00",
       "image_url": "https://picture-service.secondlife.com/7ed7e017-b752-d26b-7bca-635fee4f3237/256x192.jpg",
-      "image_source": "official_event_photo"
-    },
-    {
-      "title": "::: 4:00AM ALEY KAT LIVE @ THE RAFT",
-      "starts_at": "2026-12-05T04:00:00-08:00",
-      "venue": "the RAFT Live Music & More",
-      "category": "Live Music",
-      "description": "",
-      "url": "https://secondlife.com/my/community/events/event.php?id=8392984",
-      "teleport_url": null,
-      "official_category": true,
-      "venue_photo_checked_at": "2026-11-05T17:44:29.688869+00:00",
-      "image_url": "https://picture-service.secondlife.com/ffaba1a5-18ca-a89b-1704-f87fad200456/256x192.jpg",
-      "image_source": "official_event_photo"
+      "image_source": "official_event_photo",
+      "venue_photo_checked_at": "2026-12-02T07:31:59.104332+00:00"
     },
     {
       "title": "Bright Oh 4AM @ The Garden",
@@ -335,9 +309,9 @@
       "url": "https://secondlife.com/my/community/events/event.php?id=9513842",
       "teleport_url": null,
       "official_category": true,
-      "venue_photo_checked_at": "2026-12-03T14:25:10.974011+00:00",
       "image_url": "https://picture-service.secondlife.com/5fecca31-d7a2-4565-3eab-ba0ef06bf31d/256x192.jpg",
-      "image_source": "official_event_photo"
+      "image_source": "official_event_photo",
+      "venue_photo_checked_at": "2026-12-03T14:25:10.974011+00:00"
     },
     {
       "title": "DJ Y4N @ WATERMELON SUGAR CLUB",
@@ -348,9 +322,22 @@
       "url": "https://secondlife.com/my/community/events/event.php?id=9510114",
       "teleport_url": null,
       "official_category": true,
-      "venue_photo_checked_at": "2026-11-14T21:46:10.992131+00:00",
       "image_url": "https://picture-service.secondlife.com/02f88a18-d57e-27d2-cc7a-527190d6f0ce/256x192.jpg",
-      "image_source": "official_event_photo"
+      "image_source": "official_event_photo",
+      "venue_photo_checked_at": "2026-11-14T21:46:10.992131+00:00"
+    },
+    {
+      "title": "Grand Opening \"South Of Nowhere\" - Bar Lounge Restaurant Spa - Rock in a bayou",
+      "starts_at": "2026-12-05T04:00:00-08:00",
+      "venue": "South Of Nowhere - Bar Lounge Restaurant Spa - Rock in a bayou",
+      "category": "Nightlife & Entertainment",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514830",
+      "teleport_url": null,
+      "official_category": true,
+      "image_url": "https://picture-service.secondlife.com/00f6560f-1d63-3700-8390-929739ffcf05/256x192.jpg",
+      "image_source": "official_event_photo",
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
     },
     {
       "title": "🎧 DJ TEXAS🌟 HOST EMILY 4amslt",
@@ -361,9 +348,9 @@
       "url": "https://secondlife.com/my/community/events/event.php?id=9512516",
       "teleport_url": null,
       "official_category": true,
-      "venue_photo_checked_at": "2026-11-30T18:15:16.886483+00:00",
       "image_url": "https://picture-service.secondlife.com/ca19431a-76f4-43ce-0c8f-0d84b14fc722/256x192.jpg",
-      "image_source": "official_event_photo"
+      "image_source": "official_event_photo",
+      "venue_photo_checked_at": "2026-11-30T18:15:16.886483+00:00"
     },
     {
       "title": "🟢⭐🟢▶ 4am SHEYZ SINGING LIVE @ ~*SPIRIT OF THE OUTBACK*~ Land Down Under",
@@ -374,9 +361,9 @@
       "url": "https://secondlife.com/my/community/events/event.php?id=8694446",
       "teleport_url": null,
       "official_category": true,
-      "venue_photo_checked_at": "2026-12-02T07:31:59.104332+00:00",
       "image_url": "https://picture-service.secondlife.com/7ed7e017-b752-d26b-7bca-635fee4f3237/256x192.jpg",
-      "image_source": "official_event_photo"
+      "image_source": "official_event_photo",
+      "venue_photo_checked_at": "2026-12-02T07:31:59.104332+00:00"
     },
     {
       "title": "🔴▶▶ 2nd Half ::: SHEYZ ::: @ ~*SPIRIT OF THE OUTBACK*~ Down under",
@@ -387,22 +374,9 @@
       "url": "https://secondlife.com/my/community/events/event.php?id=7996373",
       "teleport_url": null,
       "official_category": true,
-      "venue_photo_checked_at": "2026-12-02T07:31:59.104332+00:00",
       "image_url": "https://picture-service.secondlife.com/7ed7e017-b752-d26b-7bca-635fee4f3237/256x192.jpg",
-      "image_source": "official_event_photo"
-    },
-    {
-      "title": "::: 5:00AM SAMM QENDRA LIVE @ THE RAFT",
-      "starts_at": "2026-12-05T05:00:00-08:00",
-      "venue": "the RAFT Live Music & More",
-      "category": "Live Music",
-      "description": "",
-      "url": "https://secondlife.com/my/community/events/event.php?id=8896891",
-      "teleport_url": null,
-      "official_category": true,
-      "venue_photo_checked_at": "2026-11-05T17:44:29.688869+00:00",
-      "image_url": "https://picture-service.secondlife.com/ffaba1a5-18ca-a89b-1704-f87fad200456/256x192.jpg",
-      "image_source": "official_event_photo"
+      "image_source": "official_event_photo",
+      "venue_photo_checked_at": "2026-12-02T07:31:59.104332+00:00"
     },
     {
       "title": "English Class. Voice. Comprehension/Text",
@@ -413,9 +387,9 @@
       "url": "https://secondlife.com/my/community/events/event.php?id=9513418",
       "teleport_url": null,
       "official_category": true,
-      "venue_photo_checked_at": "2026-11-05T18:07:48.894174+00:00",
       "image_url": "https://picture-service.secondlife.com/c1af9828-b4e2-d741-95cf-8bb240506dac/256x192.jpg",
-      "image_source": "official_event_photo"
+      "image_source": "official_event_photo",
+      "venue_photo_checked_at": "2026-11-05T18:07:48.894174+00:00"
     },
     {
       "title": "Saturday Live at Club Caramel - DJ Focker",
@@ -426,9 +400,9 @@
       "url": "https://secondlife.com/my/community/events/event.php?id=9511233",
       "teleport_url": null,
       "official_category": true,
-      "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00",
       "image_url": "https://picture-service.secondlife.com/af5c59f1-f2c7-daa8-e163-6a39893f4985/256x192.jpg",
-      "image_source": "official_event_photo"
+      "image_source": "official_event_photo",
+      "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
     },
     {
       "title": "🟢⭐🟢▶ 5 am SILVERLIGHT GYPSYHEART  SINGING @~*SPIRIT OF THE OUTBACK*~ Land Down Under",
@@ -439,9 +413,9 @@
       "url": "https://secondlife.com/my/community/events/event.php?id=8036066",
       "teleport_url": null,
       "official_category": true,
-      "venue_photo_checked_at": "2026-12-02T07:31:59.104332+00:00",
       "image_url": "https://picture-service.secondlife.com/7ed7e017-b752-d26b-7bca-635fee4f3237/256x192.jpg",
-      "image_source": "official_event_photo"
+      "image_source": "official_event_photo",
+      "venue_photo_checked_at": "2026-12-02T07:31:59.104332+00:00"
     },
     {
       "title": "DJAY & LOOPERS COUNTRY AND COFFEE PARTY - COME GETCHA SOME!",
@@ -451,11 +425,10 @@
       "description": "",
       "url": "https://secondlife.com/my/community/events/event.php?id=9489829",
       "teleport_url": null,
-      "maturity": "Unspecified",
       "official_category": true,
-      "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00",
       "image_url": "https://picture-service.secondlife.com/d5993fe4-722b-8002-2d77-c310c9034dc2/256x192.jpg",
-      "image_source": "official_event_photo"
+      "image_source": "official_event_photo",
+      "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
     },
     {
       "title": "🔴▶▶ 2nd Half ::: SILVERLIGHT GYPSYHEART::: @ ~*SPIRIT OF THE OUTBACK*~ Land Down Under",
@@ -466,9 +439,9 @@
       "url": "https://secondlife.com/my/community/events/event.php?id=8035594",
       "teleport_url": null,
       "official_category": true,
-      "venue_photo_checked_at": "2026-12-02T07:31:59.104332+00:00",
       "image_url": "https://picture-service.secondlife.com/7ed7e017-b752-d26b-7bca-635fee4f3237/256x192.jpg",
-      "image_source": "official_event_photo"
+      "image_source": "official_event_photo",
+      "venue_photo_checked_at": "2026-12-02T07:31:59.104332+00:00"
     },
     {
       "title": "CHRISTMAS STREET @ PURPLE'S RETREAT",
@@ -479,6 +452,8 @@
       "url": "https://secondlife.com/my/community/events/event.php?id=9512968",
       "teleport_url": null,
       "official_category": true,
+      "image_url": "https://picture-service.secondlife.com/fbe8c0a5-76b8-1ed0-f74c-226b3dde45c3/256x192.jpg",
+      "image_source": "official_event_photo",
       "venue_photo_checked_at": "2026-12-02T22:06:40.445042+00:00"
     },
     {
@@ -522,7 +497,6 @@
       "description": "",
       "url": "https://secondlife.com/my/community/events/event.php?id=9491088",
       "teleport_url": null,
-      "maturity": "Unspecified",
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
@@ -626,35 +600,12 @@
       "venue_photo_checked_at": "2026-12-02T07:31:59.104332+00:00"
     },
     {
-      "title": "About Town: Breakfast Club",
-      "starts_at": "2026-12-05T07:00:00-08:00",
-      "venue": "Burrow Cafe",
-      "category": "Miscellaneous",
-      "description": "",
-      "url": "https://secondlife.com/my/community/events/event.php?id=9494295",
-      "teleport_url": null,
-      "maturity": "Unspecified",
-      "official_category": true,
-      "venue_photo_checked_at": "2026-11-09T21:56:26.919768+00:00"
-    },
-    {
       "title": "Go 🕹️ Back To The 80s! 🕶️ Second Life's Weekend Party Destination! 🎶",
       "starts_at": "2026-12-05T07:00:00-08:00",
       "venue": "Back To The 80s Nightclub <> www.BackToThe80s.club",
       "category": "Nightlife & Entertainment",
       "description": "",
       "url": "https://secondlife.com/my/community/events/event.php?id=9511526",
-      "teleport_url": null,
-      "official_category": true,
-      "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
-    },
-    {
-      "title": "WillnWill LIVE at Moonlight Grove/Cafe Musique - 7AM SLT",
-      "starts_at": "2026-12-05T07:00:00-08:00",
-      "venue": "Cafe Musique",
-      "category": "Live Music",
-      "description": "",
-      "url": "https://secondlife.com/my/community/events/event.php?id=9320895",
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
@@ -757,28 +708,6 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-12-02T18:03:28.704750+00:00"
-    },
-    {
-      "title": "LLUIS INDIGO LIVE at Moonlight Grove/Cafe Musique at 8AM SLT",
-      "starts_at": "2026-12-05T08:00:00-08:00",
-      "venue": "Cafe Musique",
-      "category": "Live Music",
-      "description": "",
-      "url": "https://secondlife.com/my/community/events/event.php?id=9320902",
-      "teleport_url": null,
-      "official_category": true,
-      "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
-    },
-    {
-      "title": "MIKE CARNELL LIVE IN DUBLIN!",
-      "starts_at": "2026-12-05T08:00:00-08:00",
-      "venue": "The Blarney Stone - Irish Pub",
-      "category": "Live Music",
-      "description": "",
-      "url": "https://secondlife.com/my/community/events/event.php?id=8355758",
-      "teleport_url": null,
-      "official_category": true,
-      "venue_photo_checked_at": "2026-11-05T17:44:29.688869+00:00"
     },
     {
       "title": "Shipwrecks or Magic Caves",
@@ -924,17 +853,6 @@
       "venue_photo_checked_at": "2026-11-05T17:44:29.688869+00:00"
     },
     {
-      "title": "ROXANNE YSABEL LIVE at Cafe Musique/Moonlight Grove",
-      "starts_at": "2026-12-05T09:00:00-08:00",
-      "venue": "Cafe Musique",
-      "category": "Live Music",
-      "description": "",
-      "url": "https://secondlife.com/my/community/events/event.php?id=9320906",
-      "teleport_url": null,
-      "official_category": true,
-      "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
-    },
-    {
       "title": "Saturday's Dawn Star Coffee Break",
       "starts_at": "2026-12-05T09:00:00-08:00",
       "venue": "The Dawn Star",
@@ -1023,6 +941,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "DJ Ivy Chrismas Soul and Funk @ the Midnight Cabaret",
+      "starts_at": "2026-12-05T10:00:00-08:00",
+      "venue": "The Midnight Cabaret",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9505427",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
     },
     {
       "title": "DJ JAXON @ WATERMELON SUGAR CLUB",
@@ -1246,6 +1175,17 @@
       "venue_photo_checked_at": "2026-11-24T21:03:43.378293+00:00"
     },
     {
+      "title": "Game Day in Havenwood - Prizes!",
+      "starts_at": "2026-12-05T10:30:00-08:00",
+      "venue": "~) Havenwood (~ Yuletide Christmas Greetings",
+      "category": "Games & Contests",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514938",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
+    },
+    {
       "title": "TRAVEL THE WORLD on the WINGS of LUXE Paris FASHION!",
       "starts_at": "2026-12-05T10:30:00-08:00",
       "venue": "LUXE Paris Fashion House",
@@ -1257,6 +1197,17 @@
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
+      "title": "â„ï¸ Snowflakes & Carriage Rides â€” Winter Fun in the Park! ðŸŽ",
+      "starts_at": "2026-12-05T10:30:00-08:00",
+      "venue": "Bay City Park Rides",
+      "category": "Miscellaneous",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514854",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
+    },
+    {
       "title": "💄 👠 CLASSINESS IS A DRUG @ [ROUGE] 👠 💄",
       "starts_at": "2026-12-05T10:30:00-08:00",
       "venue": "[ ROUGE ] - Hotel Club Bar & Lounge / Bath & Spa / Luxury Venue",
@@ -1266,6 +1217,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-08T08:11:00.007598+00:00"
+    },
+    {
+      "title": "11 AM- GREAT OENNING with Mr LEE sings  at VARANASI HINDI CLUB",
+      "starts_at": "2026-12-05T11:00:00-08:00",
+      "venue": "Varanasi Hindi Club",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514838",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
     },
     {
       "title": "AT JAKES - DJ ANDYs SATURDAY SHOW!",
@@ -1288,6 +1250,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T17:44:29.688869+00:00"
+    },
+    {
+      "title": "BATSHIT BALL - THE BAH HUM BALL @ ALKALINE - DJ Ana",
+      "starts_at": "2026-12-05T11:00:00-08:00",
+      "venue": "Alkaline + .:.Pariah.:.",
+      "category": "Nightlife & Entertainment",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514842",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-30T12:15:20.038999+00:00"
     },
     {
       "title": "Cheeky Monkey Hunt at DINKIEWEAR... New theme each month!",
@@ -1332,6 +1305,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-12-05T00:57:54.091711+00:00"
+    },
+    {
+      "title": "DJ TAILA @ LOULOU - Good vibes only—Saturday night is officially on!!!",
+      "starts_at": "2026-12-05T11:00:00-08:00",
+      "venue": "LOULOU       https://www.loulou-sl.com/",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514890",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
     },
     {
       "title": "Dirty Sin Hookah Lounge",
@@ -1400,6 +1384,17 @@
       "maturity": "Unspecified",
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T18:07:48.894174+00:00"
+    },
+    {
+      "title": "The Way of Transcendence - Fundamental View - Chapter 7",
+      "starts_at": "2026-12-05T11:00:00-08:00",
+      "venue": "Universal Buddha Centre -Building Buddhism in Second Life",
+      "category": "Spirituality",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514891",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
     },
     {
       "title": "Unitarian Universalist Saturday Service",
@@ -1489,6 +1484,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-07T18:53:07.506230+00:00"
+    },
+    {
+      "title": "12PM - \" POOLSIDE PLEASURES\"  Saturday w/ DJ ALMA & MISS MAY",
+      "starts_at": "2026-12-05T12:00:00-08:00",
+      "venue": "24 Greenwich St - D/s BDSM Lifestyle Community & sub Safe Haven",
+      "category": "Nightlife & Entertainment",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514874",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
     },
     {
       "title": "7Seas Pothole Fishing At Poorboy's / Smitty's Continues!",
@@ -1646,6 +1652,17 @@
       "venue_photo_checked_at": "2026-11-05T18:07:48.894174+00:00"
     },
     {
+      "title": "Desire - DJ Friti & Kyo - Rare Tunes",
+      "starts_at": "2026-12-05T12:00:00-08:00",
+      "venue": "Desire - Female Club, D/s Hangout & Beach Resort",
+      "category": "Nightlife & Entertainment",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514950",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
+    },
+    {
       "title": "DreamKids Dance Crew @ Christmas Expo",
       "starts_at": "2026-12-05T12:00:00-08:00",
       "venue": "SL CHRISTMAS EXPO 5  - Region Sponsor Lil Monsters Inc.",
@@ -1699,6 +1716,28 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-12-04T08:46:41.289203+00:00"
+    },
+    {
+      "title": "Grinchmas at Kickin Boots",
+      "starts_at": "2026-12-05T12:00:00-08:00",
+      "venue": "Kickin' Boots",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514947",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-06T04:00:47.976295+00:00"
+    },
+    {
+      "title": "HURRY UP DJ MAXI ON THE STAGE COME AND JOIN US AT LOULOU",
+      "starts_at": "2026-12-05T12:00:00-08:00",
+      "venue": "LOULOU       https://www.loulou-sl.com/",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514923",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
     },
     {
       "title": "Inauguration Ball of the 46th Term of Office at CDS All Welcome",
@@ -1813,6 +1852,17 @@
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
+      "title": "Nonah and Jojo for \"Through your eyes\" by Igi and ʟօօӄɛʀ Photo Expo Opening Party!",
+      "starts_at": "2026-12-05T12:00:00-08:00",
+      "venue": "~Photo Cafe'~ Photographers & [KSS] Kika's Scripts Store",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514945",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
+    },
+    {
       "title": "Pulse//Infinity - DJ Hae Chi @ Soluna Bay",
       "starts_at": "2026-12-05T12:00:00-08:00",
       "venue": "Soluna Bay",
@@ -1836,6 +1886,17 @@
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
+      "title": "SAT Where Music Meets the Flame w/🔥DJ Dragon🔥& Mystique @ The Savoy",
+      "starts_at": "2026-12-05T12:00:00-08:00",
+      "venue": "SAVOY BALLROOM - 596 Lenox Ave in Swing Town, Creations Park",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9500526",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
       "title": "SATURDAY AFTERNOON, NOON-6 PM SLT @ ROCKIN ROBIN - 50'S, 60'S, 70'S, 80'S, TO CURRENT",
       "starts_at": "2026-12-05T12:00:00-08:00",
       "venue": "Rockin' Robin @ The PureLife Lodge - Open 24/7",
@@ -1847,6 +1908,17 @@
       "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
     },
     {
+      "title": "SIMON's LIVE DRUM PARTY @ JUICI LU's 12 PM",
+      "starts_at": "2026-12-05T12:00:00-08:00",
+      "venue": "JUICI Lu's music Club @ D'Legs",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9508291",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T20:02:06.342977+00:00"
+    },
+    {
       "title": "Saturday Event @Club Numinastic starts at 12 to 4:30PM",
       "starts_at": "2026-12-05T12:00:00-08:00",
       "venue": "Club Numinastic/Numiland",
@@ -1856,6 +1928,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
+    },
+    {
+      "title": "THE BLOCK - SATURDAY DECEMBER 5 - 12:00 PM SLT",
+      "starts_at": "2026-12-05T12:00:00-08:00",
+      "venue": "#THE BLOCK# Life Sentence",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514839",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
     },
     {
       "title": "TRA$HER LUCKY 77 SALES EVENT",
@@ -2101,6 +2184,17 @@
       "venue_photo_checked_at": "2026-12-05T00:57:54.091711+00:00"
     },
     {
+      "title": "Anime Stars K-Pop Street Dance",
+      "starts_at": "2026-12-05T13:00:00-08:00",
+      "venue": "Where the Sun lives",
+      "category": "Arts & Culture",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514868",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
+    },
+    {
       "title": "BATSHIT BALL - THE BAH HUM BALL @ ALKALINE - DJ Ana",
       "starts_at": "2026-12-05T13:00:00-08:00",
       "venue": "Chemistry Spookeasy + Alkaline Ballroom",
@@ -2143,6 +2237,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-12-04T08:46:41.289203+00:00"
+    },
+    {
+      "title": "DJ BARON @ SUSNRAYZ BEACH CLUB 1 - 3 PM SLT ~ SNOW PARTY",
+      "starts_at": "2026-12-05T13:00:00-08:00",
+      "venue": "SunRayz Coast Berach Club",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514847",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
     },
     {
       "title": "DJ Blu@fogbound 1p-3p slt",
@@ -2453,6 +2558,28 @@
       "venue_photo_checked_at": "2026-12-02T15:34:47.431423+00:00"
     },
     {
+      "title": "HAKAN DEED @LOULOU ARABESQUE - COME FEEL THE VIBE!",
+      "starts_at": "2026-12-05T13:30:00-08:00",
+      "venue": "LOULOU       https://www.loulou-sl.com/",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514920",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
+    },
+    {
+      "title": "The Great Santa Meltdown Hunt @ Alkaline",
+      "starts_at": "2026-12-05T13:30:00-08:00",
+      "venue": "Alkaline + .:.Pariah.:.",
+      "category": "Games & Contests",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514843",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-30T12:15:20.038999+00:00"
+    },
+    {
       "title": "Coffee, Contemplation & Christmas PJ's with DJ Jynxx @ J & J Crossroads!",
       "starts_at": "2026-12-05T14:00:00-08:00",
       "venue": "J&J Crossroads",
@@ -2497,6 +2624,17 @@
       "venue_photo_checked_at": "2026-11-10T01:10:28.453093+00:00"
     },
     {
+      "title": "DJ Dumpster - SamS, Zed, Womble Mix at the Midnight Cabaret",
+      "starts_at": "2026-12-05T14:00:00-08:00",
+      "venue": "The Midnight Cabaret",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514844",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
+    },
+    {
       "title": "DJ Hans' Vintage Tunes  @WBH",
       "starts_at": "2026-12-05T14:00:00-08:00",
       "venue": "WBH Curei's Floating Gallery",
@@ -2517,6 +2655,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-20T21:00:11.637177+00:00"
+    },
+    {
+      "title": "DJ Marcus & Host Cat @ The Delfina Club",
+      "starts_at": "2026-12-05T14:00:00-08:00",
+      "venue": "THE DELFINA CLUB. Est.2020. MUSIC & DANCE.  WINTER WONDERLAND",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514871",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-01T18:10:49.534683+00:00"
     },
     {
       "title": "DJ ROBBE & RANE @ MUDDY'S MUSIC CAFE - SATURDAY 2PM-4PM SLT!",
@@ -2563,6 +2712,17 @@
       "venue_photo_checked_at": "2026-11-14T21:46:10.992131+00:00"
     },
     {
+      "title": "DJ WALLKIRIA ~INTIMATE TOUCH~ SATURDAY ROMANCE 2:00 - 4:00 PM SLT",
+      "starts_at": "2026-12-05T14:00:00-08:00",
+      "venue": "INTIMATE TOUCH GENTLEMEN'S CLUB",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514797",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-25T09:21:29.035375+00:00"
+    },
+    {
       "title": "DJ Z AND HOST ARI AT WET SPOT BEACH CLUB!",
       "starts_at": "2026-12-05T14:00:00-08:00",
       "venue": "Wet Spot Beach Club",
@@ -2572,6 +2732,28 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-12-02T18:03:28.704750+00:00"
+    },
+    {
+      "title": "DJane Jetstream Constantine",
+      "starts_at": "2026-12-05T14:00:00-08:00",
+      "venue": "PULSE - Night & Strip Club",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514873",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
+    },
+    {
+      "title": "Feel the Blues w/DJ Gib & Missy @Toby's",
+      "starts_at": "2026-12-05T14:00:00-08:00",
+      "venue": "Toby's Juke Joint Blues Club - the original Blues Juke",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514795",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
     },
     {
       "title": "JUPPAR HEARTFELT   2-3  PM @ SPIRIT WOODS",
@@ -2675,13 +2857,13 @@
     {
       "title": "RE-LAUNCH PARTY@DREAM'S PURPLE HAZE CLUB!!",
       "starts_at": "2026-12-05T14:00:00-08:00",
-      "venue": "*DREAMS* by PURPLE HAZE V.I.P GENTLEMEN CLUB**",
+      "venue": "PURPLE HAZE V.I.P GENTLEMEN CLUB**",
       "category": "Nightlife & Entertainment",
       "description": "",
       "url": "https://secondlife.com/my/community/events/event.php?id=9514702",
       "teleport_url": null,
       "official_category": true,
-      "venue_photo_checked_at": "2026-12-05T09:02:50.225841+00:00"
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
     },
     {
       "title": "Rebel Yell - A Very Rebel Christmas, Magical Musical @ The Dreamer's Cave with our Exclusive VFX",
@@ -2849,6 +3031,17 @@
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
+      "title": "🐊 DJ FOY IS READY TO SHAKE THE WALLS AT WET WILLIES!",
+      "starts_at": "2026-12-05T14:00:00-08:00",
+      "venue": "WET WILLIES CLASSIC ROCK CLUB",
+      "category": "Nightlife & Entertainment",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514738",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
+    },
+    {
       "title": "RAVEN ZENORIA LIVE-Holiday Opener Party",
       "starts_at": "2026-12-05T14:30:00-08:00",
       "venue": "THE ARTSPOT GALLERY & COLONY",
@@ -2858,6 +3051,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T22:52:16.595307+00:00"
+    },
+    {
+      "title": "Test notice",
+      "starts_at": "2026-12-05T14:30:00-08:00",
+      "venue": "Evolution New Home",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514850",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
     },
     {
       "title": "🎄🔔 JINGLE & MINGLE 🔔🎄🎧 DJ RAS Mills🎤 Host Sarita Bohemia",
@@ -2880,6 +3084,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-08T08:11:00.007598+00:00"
+    },
+    {
+      "title": "3PM Coffee Break with Sir Rick - Discussion @ 24 Greenwich St",
+      "starts_at": "2026-12-05T15:00:00-08:00",
+      "venue": "24 Greenwich St - D/s BDSM Lifestyle Community & sub Safe Haven",
+      "category": "Discussion",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514875",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
     },
     {
       "title": "Adagio Karaoke",
@@ -2970,6 +3185,17 @@
       "venue_photo_checked_at": "2026-11-05T20:02:06.342977+00:00"
     },
     {
+      "title": "Jelly roll concert",
+      "starts_at": "2026-12-05T15:00:00-08:00",
+      "venue": "Hellbound Harmony",
+      "category": "Nightlife & Entertainment",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514707",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
+    },
+    {
       "title": "NeoMaximus Brandenburg Live at Helle's Angels 3pm",
       "starts_at": "2026-12-05T15:00:00-08:00",
       "venue": "Helles Angels [https://www.fb.me/Helles.Angels at Facebook]",
@@ -2979,6 +3205,28 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T18:01:48.881123+00:00"
+    },
+    {
+      "title": "SATURDAY EVENING TOURNAMENT at ~INTIMATE TOUCH~ 3:00 PM SLT",
+      "starts_at": "2026-12-05T15:00:00-08:00",
+      "venue": "INTIMATE TOUCH GENTLEMEN'S CLUB",
+      "category": "Games & Contests",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514799",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-25T09:21:29.035375+00:00"
+    },
+    {
+      "title": "SAT💕Ouie Loves Variety💕by OuieNanda & Joyce @ The Savoy",
+      "starts_at": "2026-12-05T15:00:00-08:00",
+      "venue": "SAVOY BALLROOM - 596 Lenox Ave in Swing Town, Creations Park",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9500528",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
       "title": "SONGBIRD SORBET LIVE AT KITTENZ",
@@ -3027,13 +3275,13 @@
     {
       "title": "The Monarchs Beyond Realty",
       "starts_at": "2026-12-05T15:00:00-08:00",
-      "venue": "Monarchs \"Beyond Reality\" - Saturday, November 20th @ 4pm slt",
+      "venue": "Monarchs \"Beyond Reality\" - Saturday, December 5th 12pm SLT",
       "category": "Arts & Culture",
       "description": "",
       "url": "https://secondlife.com/my/community/events/event.php?id=9505371",
       "teleport_url": null,
       "official_category": true,
-      "venue_photo_checked_at": "2026-11-16T09:48:58.541264+00:00"
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
     },
     {
       "title": "⋆˚꩜｡NABI TEAM WELCOMES YOU to UPGRADE your SL EXPERIENCE",
@@ -3058,6 +3306,28 @@
       "venue_photo_checked_at": "2026-11-05T18:01:48.881123+00:00"
     },
     {
+      "title": "❄️ The Gilded Winter @ O K I Y A ❄️",
+      "starts_at": "2026-12-05T15:00:00-08:00",
+      "venue": "; O K I Y A ;  - \" A GUILDED WINTER\" 70% OFF LOVENSE DEC 1-31ST",
+      "category": "Nightlife & Entertainment",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514779",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-01T06:30:42.451104+00:00"
+    },
+    {
+      "title": "⭐🎵⭐ 3 PM: DJ WHYIMAN @ The Golden Hour Club ⭐🎵⭐",
+      "starts_at": "2026-12-05T15:00:00-08:00",
+      "venue": "[The Golden Hour Club] * Live Music & Dance *",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514835",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
       "title": "🎄 Nuvolino - 3:00 PM - LIVE at the Holly Jolly Café – SL Christmas Expo 🎄",
       "starts_at": "2026-12-05T15:00:00-08:00",
       "venue": "SL CHRISTMAS EXPO 2026 WELCOME REGION",
@@ -3067,6 +3337,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-20T11:11:26.769238+00:00"
+    },
+    {
+      "title": "🎸 DJ Tim Is Rockin' The Block! 🎸 Take a Trip 🕹️ Back To The 80s! 🎧",
+      "starts_at": "2026-12-05T15:00:00-08:00",
+      "venue": "Back To The 80s Nightclub <> www.BackToThe80s.club",
+      "category": "Nightlife & Entertainment",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514825",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
       "title": "🔥 Foxy & Pandora - ELECTRIC REINDEER DJ CLUB EVENT 🔥",
@@ -3190,6 +3471,17 @@
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
+      "title": "DJ Mallon upbeat disco house @ the Midnight Cabaret",
+      "starts_at": "2026-12-05T16:00:00-08:00",
+      "venue": "The Midnight Cabaret",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514846",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
+    },
+    {
       "title": "DJ SKY AND HOST SINCA AT WET SPOT BEACH CLUB",
       "starts_at": "2026-12-05T16:00:00-08:00",
       "venue": "Wet Spot Beach Club",
@@ -3265,6 +3557,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-12-04T08:46:41.289203+00:00"
+    },
+    {
+      "title": "Enha @ Perennial Plaza",
+      "starts_at": "2026-12-05T16:00:00-08:00",
+      "venue": "Perennial Plaza",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514753",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T09:02:50.225841+00:00"
     },
     {
       "title": "FEED A SMILE EVENT - MAX KLEEN FOR AN HOUR OF GREAT TUNES AT THE VIBE VENUE",
@@ -3421,6 +3724,17 @@
       "venue_photo_checked_at": "2026-11-29T19:02:25.265818+00:00"
     },
     {
+      "title": "❄️ Angels in Ivory @ O K I Y A ❄️",
+      "starts_at": "2026-12-05T16:00:00-08:00",
+      "venue": "; O K I Y A ;  - \" A GUILDED WINTER\" 70% OFF LOVENSE DEC 1-31ST",
+      "category": "Nightlife & Entertainment",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514780",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-01T06:30:42.451104+00:00"
+    },
+    {
       "title": "⭐GRAN FINALE PRESENTS: DJ VELVET⭐",
       "starts_at": "2026-12-05T16:00:00-08:00",
       "venue": "Gran Finale",
@@ -3476,6 +3790,17 @@
       "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
     },
     {
+      "title": "🐊 DJ FANNY IS ROCKING WET WILLIES AND BRINGING THE ROCK TO WET WILLIES!",
+      "starts_at": "2026-12-05T16:00:00-08:00",
+      "venue": "WET WILLIES CLASSIC ROCK CLUB",
+      "category": "Nightlife & Entertainment",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514739",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
+    },
+    {
       "title": "🐸 DJ Puntito & Kitten, 4-6PM 🐸",
       "starts_at": "2026-12-05T16:00:00-08:00",
       "venue": "KeKuKi",
@@ -3485,6 +3810,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T18:01:48.881123+00:00"
+    },
+    {
+      "title": "📼 You Want To Go 🕹️ Back To The 80s! 🕶️ For DJ AJ's Saturday Night Rewind 📼",
+      "starts_at": "2026-12-05T16:00:00-08:00",
+      "venue": "Back To The 80s Nightclub <> www.BackToThe80s.club",
+      "category": "Nightlife & Entertainment",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514832",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
       "title": "Fantastic Fireworks @WBH Curei's Floating Gallery",
@@ -3564,6 +3900,17 @@
       "venue_photo_checked_at": "2026-12-03T05:22:08.973586+00:00"
     },
     {
+      "title": "DJ AJ's 🤘 Saturday Night Rewind 📼 Is Taking You 🕹️ Back To The 80s! 🕶️",
+      "starts_at": "2026-12-05T17:00:00-08:00",
+      "venue": "Back To The 80s Nightclub <> www.BackToThe80s.club",
+      "category": "Nightlife & Entertainment",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514833",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
       "title": "DJ Alan's Saturday Night Dance Party @ The Canadian Club Lodge!",
       "starts_at": "2026-12-05T17:00:00-08:00",
       "venue": "Canadian Club Lodge, Canada",
@@ -3597,6 +3944,28 @@
       "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
     },
     {
+      "title": "JASE BRANNER Performs Live @ 5pm at Winterscape. Live singer! Live Performance",
+      "starts_at": "2026-12-05T17:00:00-08:00",
+      "venue": "Winterscape at The Right Chord",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514225",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-29T19:02:25.265818+00:00"
+    },
+    {
+      "title": "KARAOKE NIGHT AT THE HILLS! TRIVIA, GIVEAWAYS AND MORE!",
+      "starts_at": "2026-12-05T17:00:00-08:00",
+      "venue": "The Hills Pier",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514171",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
+    },
+    {
       "title": "Live Dj @ Ziggy's \" Dj King\" with the Weekly Royal Rave",
       "starts_at": "2026-12-05T17:00:00-08:00",
       "venue": "Ziggy's",
@@ -3619,12 +3988,34 @@
       "venue_photo_checked_at": "2026-11-22T02:21:05.969062+00:00"
     },
     {
+      "title": "NOHJ MARTINEK",
+      "starts_at": "2026-12-05T17:00:00-08:00",
+      "venue": "UNDER THE SOUTHERN CROSS-AUSTRALIA",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514856",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T19:03:36.679412+00:00"
+    },
+    {
       "title": "ROSEDROP RUST LIVE AT KITTENZ",
       "starts_at": "2026-12-05T17:00:00-08:00",
       "venue": "Kittenz Kreation - https://kittenzkreations.club/",
       "category": "Live Music",
       "description": "",
       "url": "https://secondlife.com/my/community/events/event.php?id=9501080",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "SAT Take the Southern Route with💕Shugg💕@ The Savoy",
+      "starts_at": "2026-12-05T17:00:00-08:00",
+      "venue": "SAVOY BALLROOM - 596 Lenox Ave in Swing Town, Creations Park",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9495834",
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
@@ -3641,6 +4032,28 @@
       "venue_photo_checked_at": "2026-11-30T04:28:54.501726+00:00"
     },
     {
+      "title": "TALON HAWKS @ GUTHRIES  5 PM SL!",
+      "starts_at": "2026-12-05T17:00:00-08:00",
+      "venue": "GUTHRIES FOLK CLUB",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513971",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-04T08:46:41.289203+00:00"
+    },
+    {
+      "title": "The Real Life Paintings and Photography of Jezzika Debevec",
+      "starts_at": "2026-12-05T17:00:00-08:00",
+      "venue": "Mystic Shores Art Gallery",
+      "category": "Arts & Culture",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514757",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
+    },
+    {
       "title": "URBAN HARVY LIVE @ ROCKIN ROBIN - 50'S, 60'S, 70'S, 80'S,  TO CURRENT ON SATURDAY, 5-6 PM SLT",
       "starts_at": "2026-12-05T17:00:00-08:00",
       "venue": "Rockin' Robin @ The PureLife Lodge - Open 24/7",
@@ -3650,6 +4063,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
+    },
+    {
+      "title": "❄️ Champagne & Snow @ O K I Y A ❄️",
+      "starts_at": "2026-12-05T17:00:00-08:00",
+      "venue": "; O K I Y A ;  - \" A GUILDED WINTER\" 70% OFF LOVENSE DEC 1-31ST",
+      "category": "Nightlife & Entertainment",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514781",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-01T06:30:42.451104+00:00"
     },
     {
       "title": "🎄 MrMikie String - 5:00 PM - LIVE at the Holly Jolly Café – SL Christmas Expo 🎄",
@@ -3729,6 +4153,17 @@
       "venue_photo_checked_at": "2026-11-06T21:51:19.504707+00:00"
     },
     {
+      "title": "*AUBREY LYNN LIVE @ TELLING STORIES MUSIC PARK*",
+      "starts_at": "2026-12-05T18:00:00-08:00",
+      "venue": "Telling Stories Music Park",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514451",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T00:57:54.091711+00:00"
+    },
+    {
       "title": "*DJ JESS Providing High Energy Tunes at Dassani's Tonight 6-8 PM SLT*",
       "starts_at": "2026-12-05T18:00:00-08:00",
       "venue": "Dassani's at Gull's Wing Marina",
@@ -3738,6 +4173,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T18:01:48.881123+00:00"
+    },
+    {
+      "title": "*DJ JESS has the Christmas Village Swingin' Tonight 6-8 PM*",
+      "starts_at": "2026-12-05T18:00:00-08:00",
+      "venue": "Gulls Wing Christmas Village",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9509500",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
     },
     {
       "title": "6PM SLT - SOCKHOP SATURDAY NIGHT @ THE CELLAR JAZZ CLUB",
@@ -3751,6 +4197,50 @@
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
+      "title": "6PM The Sensual Sunset w/ \"DJ SHELL & BROOK\" @ 24 Greenwich St",
+      "starts_at": "2026-12-05T18:00:00-08:00",
+      "venue": "24 Greenwich St - D/s BDSM Lifestyle Community & sub Safe Haven",
+      "category": "Nightlife & Entertainment",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514876",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
+    },
+    {
+      "title": "6pm WOLFIE MOONSHADOW @ VIVE AmA RIE",
+      "starts_at": "2026-12-05T18:00:00-08:00",
+      "venue": "VIVE Ama RIE, AfterGlow, Feels Like Home",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9512391",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-23T05:32:53.665228+00:00"
+    },
+    {
+      "title": "Are You Naughty or Nice with DJ Dar @ J & J Crossroads!",
+      "starts_at": "2026-12-05T18:00:00-08:00",
+      "venue": "J&J Crossroads - Office",
+      "category": "Nightlife & Entertainment",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513974",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
+    },
+    {
+      "title": "BRM RADIO PRESENTS ZODIAC VIBES THE AFTER PARTY",
+      "starts_at": "2026-12-05T18:00:00-08:00",
+      "venue": "BRM ENT - BRM RADIO - 67 VENUE",
+      "category": "Nightlife & Entertainment",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513693",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
+    },
+    {
       "title": "BTBD  Santa's Sweet Selfie",
       "starts_at": "2026-12-05T18:00:00-08:00",
       "venue": "Baby Twinkle boutique & Deco (animesh and prim baby's )",
@@ -3762,6 +4252,17 @@
       "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
     },
     {
+      "title": "CHRISTMAS STREET @ PURPLE'S RETREAT",
+      "starts_at": "2026-12-05T18:00:00-08:00",
+      "venue": "Christmas Street @ Purple's Retreat",
+      "category": "Miscellaneous",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9512970",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-02T22:06:40.445042+00:00"
+    },
+    {
       "title": "Carnage Rock of Ages Event @ Club Carnage",
       "starts_at": "2026-12-05T18:00:00-08:00",
       "venue": "Club Carnage Est. 2005",
@@ -3771,6 +4272,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "DJ  ALLEN SQUISHY BEAR WILDER @ UNDER THE SOUTHERN CRSS",
+      "starts_at": "2026-12-05T18:00:00-08:00",
+      "venue": "UNDER THE SOUTHERN CROSS-AUSTRALIA",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514862",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T19:03:36.679412+00:00"
     },
     {
       "title": "DJ Bela and Baddog at the Hammerhead Beach Club.",
@@ -3795,6 +4307,17 @@
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
+      "title": "DJ FALCON at ~INTIMATE TOUCH~ Up Town Saturday Night - 6:00 TO 8:00 PM SLT",
+      "starts_at": "2026-12-05T18:00:00-08:00",
+      "venue": "INTIMATE TOUCH GENTLEMEN'S CLUB",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514800",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-25T09:21:29.035375+00:00"
+    },
+    {
       "title": "DJ FRANKIE @ WATERMELON  SUGAR CLUB",
       "starts_at": "2026-12-05T18:00:00-08:00",
       "venue": "WATERMELON SUGAR COUNTRY",
@@ -3804,6 +4327,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-14T21:46:10.992131+00:00"
+    },
+    {
+      "title": "DJ Henri - Saturday Chill @ The Creede Opera House",
+      "starts_at": "2026-12-05T18:00:00-08:00",
+      "venue": "1890s Creede Colorado",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9512258",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
     },
     {
       "title": "DJ Possum and Host Aly",
@@ -3839,6 +4373,17 @@
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
+      "title": "Haileys Birthday Celebrate with us and her birthday",
+      "starts_at": "2026-12-05T18:00:00-08:00",
+      "venue": "Boudoir of Secrets",
+      "category": "Nightlife & Entertainment",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513779",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
+    },
+    {
       "title": "KastleRock Presents - This Week’s New Tunes! with DJ Ravenborn 🎧",
       "starts_at": "2026-12-05T18:00:00-08:00",
       "venue": "KastleRock Rock & Metal Club - ADULTS ONLY",
@@ -3872,6 +4417,61 @@
       "venue_photo_checked_at": "2026-11-08T16:48:02.091975+00:00"
     },
     {
+      "title": "Marqs DeSade performing Live at Christmas Dreams",
+      "starts_at": "2026-12-05T18:00:00-08:00",
+      "venue": "Christmas Dreams 2026",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513934",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
+    },
+    {
+      "title": "PICKER APOGEE @ GUTHRIES  6 PM SL!",
+      "starts_at": "2026-12-05T18:00:00-08:00",
+      "venue": "GUTHRIES FOLK CLUB",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513977",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-04T08:46:41.289203+00:00"
+    },
+    {
+      "title": "Rocky toocool 😎 singing 🎸  live @ Queens royal venue",
+      "starts_at": "2026-12-05T18:00:00-08:00",
+      "venue": "House of Kalidonya. Queens Royale",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514872",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
+    },
+    {
+      "title": "SATURDAY EVENING, 6 PM-MIDNIGHT SLT @ ROCKIN ROBIN - 50'S, 60'S, 70'S, 80'S, TO CURRENT",
+      "starts_at": "2026-12-05T18:00:00-08:00",
+      "venue": "Rockin' Robin @ The PureLife Lodge - Open 24/7",
+      "category": "Nightlife & Entertainment",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513099",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
+    },
+    {
+      "title": "SHAYE DEZNO LIVE @ ROCKIN ROBIN - 50'S, 60'S, 70'S, 80'S, TO CURRENT ON SATURDAY, 6-7 PM SLT",
+      "starts_at": "2026-12-05T18:00:00-08:00",
+      "venue": "Rockin' Robin @ The PureLife Lodge - Open 24/7",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513089",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
+    },
+    {
       "title": "SINFUL SATURDAY @ SAVAGE RHYTHM~DJ KAM is SEX ON HEELS!! NAUGHTY is HER MIDDLE NAME!",
       "starts_at": "2026-12-05T18:00:00-08:00",
       "venue": "~*~ Savage Family ~*~",
@@ -3892,6 +4492,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
+    },
+    {
+      "title": "Sanctuary of the Butterfly:  Eight Nights of Light",
+      "starts_at": "2026-12-05T18:00:00-08:00",
+      "venue": "Sanctuary of the Butterfly",
+      "category": "Spirituality",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513037",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
     },
     {
       "title": "Trans-Siberian Orchestra Tribute Show at City of Lara by Lightning Productions",
@@ -3949,6 +4560,17 @@
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
+      "title": "strum diesel  Performs LIVE 6pm  @ Pompeii - Live Music! Live Singer!",
+      "starts_at": "2026-12-05T18:00:00-08:00",
+      "venue": "Winterscape at The Right Chord",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514227",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-29T19:02:25.265818+00:00"
+    },
+    {
       "title": "~ 6-8 PM DJ GOTH AND HOST FRANNIE ~ DISCO NIGHT ~",
       "starts_at": "2026-12-05T18:00:00-08:00",
       "venue": "WILDROSE MUSIC CLUB",
@@ -3958,6 +4580,28 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T18:01:48.881123+00:00"
+    },
+    {
+      "title": "~ LIVE MUSIC ~ TOMMY",
+      "starts_at": "2026-12-05T18:00:00-08:00",
+      "venue": "The Muses",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514708",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
+    },
+    {
+      "title": "❄️ Beneath the Winter Veil @ O K I Y A ❄️",
+      "starts_at": "2026-12-05T18:00:00-08:00",
+      "venue": "; O K I Y A ;  - \" A GUILDED WINTER\" 70% OFF LOVENSE DEC 1-31ST",
+      "category": "Nightlife & Entertainment",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514782",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-01T06:30:42.451104+00:00"
     },
     {
       "title": "❤️FOXXIES FRI DJ FOXXEE🌹6PM ROMANCE DANCING CLOUDS FRANKS FRANK'S HARMONY 511 HOTWIFE",
@@ -4103,6 +4747,17 @@
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
+      "title": "🎶💜 SINGER/SONGWRITER HELENA NAVARITA LIVE SATURDAY AT 6 PM SLT | LOVE & HARMONY JAZZ! 🎤🌹",
+      "starts_at": "2026-12-05T18:00:00-08:00",
+      "venue": "Love&Harmony Jazz Romantic Award Winning Venue",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514159",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
+    },
+    {
       "title": "🏳️‍⚧️🏳️‍🌈Tonight: DJ Revvie at Heart of Gold 🏳️‍🌈🏳️‍⚧️",
       "starts_at": "2026-12-05T18:00:00-08:00",
       "venue": "Heart of Gold",
@@ -4112,6 +4767,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "🐊 DJ RICK IS READY TO RAISE SOME HELL AT WET WILLIES!",
+      "starts_at": "2026-12-05T18:00:00-08:00",
+      "venue": "WET WILLIES CLASSIC ROCK CLUB",
+      "category": "Nightlife & Entertainment",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514740",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
     },
     {
       "title": "🔥 TURN UP YOUR SATURDAY WITH DJ OX @ RRW ROOFTOP! 🎶",
@@ -4191,6 +4857,28 @@
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
+      "title": "\"West Coast Music Dance!\" 7pm P3",
+      "starts_at": "2026-12-05T19:00:00-08:00",
+      "venue": "Adalycia Stonehaven",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513105",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
+    },
+    {
+      "title": "*SHANTU SELENE LIVE @ TELLING STORIES MUSIC PARK*",
+      "starts_at": "2026-12-05T19:00:00-08:00",
+      "venue": "Telling Stories Music Park",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514453",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T00:57:54.091711+00:00"
+    },
+    {
       "title": "7:00pm FlyGearZ Annual Reindeer Jump",
       "starts_at": "2026-12-05T19:00:00-08:00",
       "venue": "Winter's Watlz - Flyte -  FlyGearZ Entertainment",
@@ -4202,6 +4890,17 @@
       "venue_photo_checked_at": "2026-11-07T02:57:15.656335+00:00"
     },
     {
+      "title": "7pm JAK & GROOT @ VIVE AmA RIE",
+      "starts_at": "2026-12-05T19:00:00-08:00",
+      "venue": "VIVE Ama RIE, AfterGlow, Feels Like Home",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9512392",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-23T05:32:53.665228+00:00"
+    },
+    {
       "title": "Biker Night @ The Gallry",
       "starts_at": "2026-12-05T19:00:00-08:00",
       "venue": "The Gallery Strip Club & Mall",
@@ -4211,6 +4910,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
+    },
+    {
+      "title": "DAPPER AND FLAPPER NIGHT 1920'S THEME @ GENERATION XYZ",
+      "starts_at": "2026-12-05T19:00:00-08:00",
+      "venue": "Generation XYZ 80s, 90s, 00s Music, Arcade, Bowling and More",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514946",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
     },
     {
       "title": "DJ BEX BRINGS the BLUES TO FOGBOUND",
@@ -4257,6 +4967,28 @@
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
+      "title": "DJ Shmoka @ HOTLANTA BLUES CLUB 7to 10pm/slt",
+      "starts_at": "2026-12-05T19:00:00-08:00",
+      "venue": "Hotlanta Blues",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514674",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T18:01:48.881123+00:00"
+    },
+    {
+      "title": "DJ ZIN LANE @ MOONLIGHT SONATA WITH HOSTESS DARLA WITH LOVE UNDER THE STARS  !",
+      "starts_at": "2026-12-05T19:00:00-08:00",
+      "venue": "Moonlight Sonata - The little club with a big heart",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9499518",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
+    },
+    {
       "title": "DJ ZIN LANE @ MOONLIGHT SONATA WITH HOSTESS DARLA WITH ROMANCE!",
       "starts_at": "2026-12-05T19:00:00-08:00",
       "venue": "Moonlight Sonata - The little club with a big heart",
@@ -4266,6 +4998,39 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
+    },
+    {
+      "title": "Dj STORM in  @LouLou  Venue: Arabesque     Come On !!!",
+      "starts_at": "2026-12-05T19:00:00-08:00",
+      "venue": "LOULOU       https://www.loulou-sl.com/",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514940",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
+    },
+    {
+      "title": "ICE SKATE PARTY @ DRAMA LIBRE!",
+      "starts_at": "2026-12-05T19:00:00-08:00",
+      "venue": "DRAMA LIBRE!",
+      "category": "Nightlife & Entertainment",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514745",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
+    },
+    {
+      "title": "Justine live at Guthrie's Folk Club",
+      "starts_at": "2026-12-05T19:00:00-08:00",
+      "venue": "GUTHRIES FOLK CLUB",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9069280",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-04T08:46:41.289203+00:00"
     },
     {
       "title": "LIVE - This is How We Tutu Ballet Show @ Moulin Rouge",
@@ -4290,6 +5055,61 @@
       "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
     },
     {
+      "title": "Meme Moore performing Live at Christmas Dreams",
+      "starts_at": "2026-12-05T19:00:00-08:00",
+      "venue": "Christmas Dreams 2026",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513984",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
+    },
+    {
+      "title": "Movie Night",
+      "starts_at": "2026-12-05T19:00:00-08:00",
+      "venue": "Christopher Street",
+      "category": "Nightlife & Entertainment",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9512568",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
+    },
+    {
+      "title": "Prohibition Repeal Day party",
+      "starts_at": "2026-12-05T19:00:00-08:00",
+      "venue": "Lil's Bar and Chain",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9512570",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
+    },
+    {
+      "title": "ROMANTIC LOVE SONGS WITH DJ REMO AND NATALIE 7-9 PM SLT",
+      "starts_at": "2026-12-05T19:00:00-08:00",
+      "venue": "Romance in the Clouds  @ Anaconda Estates Date Night Resort",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=8773685",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-03T05:22:08.973586+00:00"
+    },
+    {
+      "title": "RoseWould Anniversary w/DJ Sam at RoseWould Plantation Sex Club, Swingers and Nude Beach",
+      "starts_at": "2026-12-05T19:00:00-08:00",
+      "venue": "RoseWould Plantation Sex Club, Swinger & Nude Beach Reception",
+      "category": "Nightlife & Entertainment",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9512334",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-30T04:28:54.501726+00:00"
+    },
+    {
       "title": "SATIN GALLI & ERIN FROG LIVE AT FRANK'S ELITE",
       "starts_at": "2026-12-05T19:00:00-08:00",
       "venue": "Franks Elite Jazz Club - Elegant Romance",
@@ -4301,6 +5121,39 @@
       "venue_photo_checked_at": "2026-11-05T17:44:29.688869+00:00"
     },
     {
+      "title": "SHOP LIFTING WITH LOTTA! SPURT PLAZA TONIGHT 7PM",
+      "starts_at": "2026-12-05T19:00:00-08:00",
+      "venue": "Spurt LGBTQIA, Gay Beach. Gay Club,Residential, Shopping",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514837",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T00:57:54.091711+00:00"
+    },
+    {
+      "title": "Saturday Night 🎸 Rockin' And Poppin' 🕹️ Back To The 80s! 🕶️ With DJ Ronin! 🎸",
+      "starts_at": "2026-12-05T19:00:00-08:00",
+      "venue": "Back To The 80s Nightclub <> www.BackToThe80s.club",
+      "category": "Nightlife & Entertainment",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514827",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "TRENDS ARE TEMPORARY. GOOD TASTE IS FOREVER!",
+      "starts_at": "2026-12-05T19:00:00-08:00",
+      "venue": "LUXE Paris Fashion House",
+      "category": "Arts & Culture",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514251",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
       "title": "TwoStep SpiritWeaver & Beth Odets LiVE! ! Yvies Heaven Beachclub!",
       "starts_at": "2026-12-05T19:00:00-08:00",
       "venue": "Yvie's Heaven BeachClub, Est 2005",
@@ -4310,6 +5163,39 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T18:01:48.881123+00:00"
+    },
+    {
+      "title": "~ LIVE MUSIC ~ AINT MRBEHAVING",
+      "starts_at": "2026-12-05T19:00:00-08:00",
+      "venue": "The Muses",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514710",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
+    },
+    {
+      "title": "~ RARA DESTINY LIVE AT SOMEWHERE ELSE AT LUTZ CITY OF TEMPLEMORE ~",
+      "starts_at": "2026-12-05T19:00:00-08:00",
+      "venue": "Lutz City of Templemore  [https://flic.kr/g/GetRW Flickr]",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513586",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-02T20:07:14.567603+00:00"
+    },
+    {
+      "title": "❄️ Frosted in Gold @ O K I Y A ❄️",
+      "starts_at": "2026-12-05T19:00:00-08:00",
+      "venue": "; O K I Y A ;  - \" A GUILDED WINTER\" 70% OFF LOVENSE DEC 1-31ST",
+      "category": "Nightlife & Entertainment",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514783",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-01T06:30:42.451104+00:00"
     },
     {
       "title": "❤️FOXXIES SAT DJ FOXXEE🌹7PM ROMANTIC BALLROOM DANCING FRANKS FRANK'S LOVE HARMONY CLOUDS 511",
@@ -4399,6 +5285,17 @@
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
+      "title": "🎶✨LOVE AND HARMONY JAZZ PRESENTS RAFAELA HEARTSONG THIS SATURDAY AT 7 PM 🎤🌹",
+      "starts_at": "2026-12-05T19:00:00-08:00",
+      "venue": "Love&Harmony Jazz Romantic Award Winning Venue",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514160",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
+    },
+    {
       "title": "💜🎶 SATURDAY NIGHT GROOVES WITH DJ LIA @ RRW ROOFTOP! 🔥",
       "starts_at": "2026-12-05T19:00:00-08:00",
       "venue": "Roll R Way Entertainment",
@@ -4465,6 +5362,72 @@
       "venue_photo_checked_at": "2026-11-08T08:11:00.007598+00:00"
     },
     {
+      "title": "*~*~ VEO VOOM LIVE @ TELLING STORIES MUSIC PARK*`~*~",
+      "starts_at": "2026-12-05T20:00:00-08:00",
+      "venue": "Telling Stories Music Park",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514455",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T00:57:54.091711+00:00"
+    },
+    {
+      "title": "8PM \"THE QUIET STORM\" with AMAZING DJ DIME & SHELL at 24",
+      "starts_at": "2026-12-05T20:00:00-08:00",
+      "venue": "24 Greenwich St - D/s BDSM Lifestyle Community & sub Safe Haven",
+      "category": "Nightlife & Entertainment",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514877",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
+    },
+    {
+      "title": "BTBD Jolly Old Santa",
+      "starts_at": "2026-12-05T20:00:00-08:00",
+      "venue": "Baby Twinkle boutique & Deco (animesh and prim baby's )",
+      "category": "Commercial",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9511793",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
+    },
+    {
+      "title": "D-Luv SET! Rocking the night! 8 to 10 pm SLT",
+      "starts_at": "2026-12-05T20:00:00-08:00",
+      "venue": "Muddy's Music Cafe & Radio (PG) Where Everyone Knows Your Name",
+      "category": "Nightlife & Entertainment",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9502233",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "DJ AIRCA @ UNDER THE SOUTHERN CROSS",
+      "starts_at": "2026-12-05T20:00:00-08:00",
+      "venue": "UNDER THE SOUTHERN CROSS-AUSTRALIA",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514869",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T19:03:36.679412+00:00"
+    },
+    {
+      "title": "DJ BECCI AT WET SPOT BEACH CLUB!",
+      "starts_at": "2026-12-05T20:00:00-08:00",
+      "venue": "Wet Spot Beach Club",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514539",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-02T18:03:28.704750+00:00"
+    },
+    {
       "title": "DJ DC @ WATERMELON SUGAR CLUB",
       "starts_at": "2026-12-05T20:00:00-08:00",
       "venue": "WATERMELON SUGAR COUNTRY",
@@ -4485,6 +5448,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
+    },
+    {
+      "title": "DJ Soul and Hosts Aine and Egg",
+      "starts_at": "2026-12-05T20:00:00-08:00",
+      "venue": "Honey Badger Club",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9511516",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-19T06:13:59.737418+00:00"
     },
     {
       "title": "DOWNUNDER LIVE AT FRANK'S ELITE",
@@ -4531,6 +5505,50 @@
       "venue_photo_checked_at": "2026-11-05T18:07:48.894174+00:00"
     },
     {
+      "title": "WINTER GARDEN FORMAL AT THE WILLOWS - DJ TINAMARIE BECK 8-10PM",
+      "starts_at": "2026-12-05T20:00:00-08:00",
+      "venue": "The Willows",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9511547",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T22:52:16.595307+00:00"
+    },
+    {
+      "title": "~ RASPBURY LIVE AT SOMEHWHERE ELSE AT LUTZ CITY OF TEMPLEMORE ~",
+      "starts_at": "2026-12-05T20:00:00-08:00",
+      "venue": "Lutz City of Templemore  [https://flic.kr/g/GetRW Flickr]",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9513587",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-02T20:07:14.567603+00:00"
+    },
+    {
+      "title": "❄️ Snowfall & Silk @ O K I Y A ❄️",
+      "starts_at": "2026-12-05T20:00:00-08:00",
+      "venue": "; O K I Y A ;  - \" A GUILDED WINTER\" 70% OFF LOVENSE DEC 1-31ST",
+      "category": "Nightlife & Entertainment",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514784",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-01T06:30:42.451104+00:00"
+    },
+    {
+      "title": "❤️*** THE WHISKEY GO ROUND pass the mic  8:00 pm live music",
+      "starts_at": "2026-12-05T20:00:00-08:00",
+      "venue": "Sunshine Daydream",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=8019261",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
+    },
+    {
       "title": "❤️FOXXIES SAT DJ FOXXEE🌹8PM ROMANCE DANCING BALLROOM FRANKS FRANK'S HARMONY HOTWIFE",
       "starts_at": "2026-12-05T20:00:00-08:00",
       "venue": "*FOXXIES ROMANTIC BALLROOM ELEGANT JAZZ CLUB DANCING & GARDENS",
@@ -4551,6 +5569,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
+    },
+    {
+      "title": "🌙🔥 SATURDAY NIGHT FINALE WITH DJ SUGARWOOF @ RRW ROOFTOP! 🎶",
+      "starts_at": "2026-12-05T20:00:00-08:00",
+      "venue": "Roll R Way Entertainment",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9511549",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
     },
     {
       "title": "🌹FOXXIES SAT DJ FOXXEELADY🌹8:00PM ROMANTIC BALLROOM FRANKS FRANK'S HARMONY MUSIC 511 CALAS",
@@ -4586,6 +5615,17 @@
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
+      "title": "🎂 DJ Cupcake 🎂 Brings The Saturday Night Sweets 🕹️ Back To The 80s! 🕶️",
+      "starts_at": "2026-12-05T20:00:00-08:00",
+      "venue": "Back To The 80s Nightclub <> www.BackToThe80s.club",
+      "category": "Nightlife & Entertainment",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9511531",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
       "title": "🎄 Charice - 8:00 PM - LIVE at the Holly Jolly Café – SL Christmas Expo 🎄",
       "starts_at": "2026-12-05T20:00:00-08:00",
       "venue": "SL CHRISTMAS EXPO 2026 WELCOME REGION",
@@ -4606,6 +5646,28 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "🎶💜 CELEBRATE 7 YEARS OF LOVE & HARMONY JAZZ WITH DJ WHIT KIDD!   🎧 8 PM to 10 PM SLT",
+      "starts_at": "2026-12-05T20:00:00-08:00",
+      "venue": "Love&Harmony Jazz Romantic Award Winning Venue",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514855",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
+    },
+    {
+      "title": "🎸 DJ EL LOCO JACK BRINGS THE ULTIMATE US VS UK ROCK BATTLE TO WET WILLIES!",
+      "starts_at": "2026-12-05T20:00:00-08:00",
+      "venue": "WET WILLIES CLASSIC ROCK CLUB",
+      "category": "Nightlife & Entertainment",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514788",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
     },
     {
       "title": "Morality Monkeys",
@@ -4641,6 +5703,17 @@
       "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
     },
     {
+      "title": "Go 🕹️ Back To The 80s! 🕶️ for 🎂 DJ Cupcake's 🎂 Saturday Night Sweets! 🍭",
+      "starts_at": "2026-12-05T21:00:00-08:00",
+      "venue": "Back To The 80s Nightclub <> www.BackToThe80s.club",
+      "category": "Nightlife & Entertainment",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514834",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
       "title": "Harvest Ball w/ DJ Temptation  @ Cabo Swingers' Resort",
       "starts_at": "2026-12-05T21:00:00-08:00",
       "venue": "Cabo Resort & Cabo Swingers Resort",
@@ -4650,6 +5723,39 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "THE QUIET STORM DJ ROD DITO AT FRANK'S ELITE",
+      "starts_at": "2026-12-05T21:00:00-08:00",
+      "venue": "Franks Elite Jazz Club - Elegant Romance",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=7995202",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:44:29.688869+00:00"
+    },
+    {
+      "title": "❄️ Heaven in the Snow @ O K I Y A ❄️",
+      "starts_at": "2026-12-05T21:00:00-08:00",
+      "venue": "; O K I Y A ;  - \" A GUILDED WINTER\" 70% OFF LOVENSE DEC 1-31ST",
+      "category": "Nightlife & Entertainment",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514785",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-01T06:30:42.451104+00:00"
+    },
+    {
+      "title": "❤️***   THE WHISKEY GO ROUND pass the mic  9:00 pm live music",
+      "starts_at": "2026-12-05T21:00:00-08:00",
+      "venue": "Sunshine Daydream",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=8019262",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
     },
     {
       "title": "🌹FOXXIES SAT DJ FOXXEE🌹 9PM ROMANTIC DANCING FRANKS FRANK'S BALLROOM LOVE HARMONY CLOUDS",
@@ -4740,6 +5846,39 @@
       "venue_photo_checked_at": "2026-11-14T21:46:10.992131+00:00"
     },
     {
+      "title": "✨ Welcome To Hill Valley ✨ Second Life's 🕹️ Home Of The 80s 🕶️",
+      "starts_at": "2026-12-05T22:00:00-08:00",
+      "venue": "Back To The 80s Nightclub <> www.BackToThe80s.club",
+      "category": "Nightlife & Entertainment",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9510773",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "❄️ Winter's Golden Kiss @ O K I Y A ❄️",
+      "starts_at": "2026-12-05T22:00:00-08:00",
+      "venue": "; O K I Y A ;  - \" A GUILDED WINTER\" 70% OFF LOVENSE DEC 1-31ST",
+      "category": "Nightlife & Entertainment",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514786",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-01T06:30:42.451104+00:00"
+    },
+    {
+      "title": "❤️ *** THE WHISKEY GO ROUND pass the mic  10:00 pm live music",
+      "starts_at": "2026-12-05T22:00:00-08:00",
+      "venue": "Sunshine Daydream",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=8019263",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
+    },
+    {
       "title": "🌜 NOCTURNAL SESSIONS @ [ ROUGE ] 🌛",
       "starts_at": "2026-12-05T22:00:00-08:00",
       "venue": "[ ROUGE ] - Hotel Club Bar & Lounge / Bath & Spa / Luxury Venue",
@@ -4749,6 +5888,39 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-08T08:11:00.007598+00:00"
+    },
+    {
+      "title": "🎄 IT'S TIME Balloon Arches",
+      "starts_at": "2026-12-05T22:00:00-08:00",
+      "venue": "Baby Twinkle boutique & Deco (animesh and prim baby's )",
+      "category": "Commercial",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9511795",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
+    },
+    {
+      "title": "🎶🌙 LATE NIGHT AUTUMN VIBES WITH DJ SHAR AT LOVE & HARMONY JAZZ This Saturday ~ 10pm 🌹",
+      "starts_at": "2026-12-05T22:00:00-08:00",
+      "venue": "Love&Harmony Jazz Romantic Award Winning Venue",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514161",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
+    },
+    {
+      "title": "🐊 DJ ROWAN IS BRINGING A LOT OF ATTITUDE, AND A WHOLE LOT OF ROCK TO WET WILLIES!",
+      "starts_at": "2026-12-05T22:00:00-08:00",
+      "venue": "WET WILLIES CLASSIC ROCK CLUB",
+      "category": "Nightlife & Entertainment",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514741",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
     },
     {
       "title": "😎🎶 BEAUTIFUL CHAOS w/ DJ Jasmine & Dana 🎶😎",
@@ -4771,6 +5943,28 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "❄️ Ivory After Dark @ O K I Y A ❄️",
+      "starts_at": "2026-12-05T23:00:00-08:00",
+      "venue": "; O K I Y A ;  - \" A GUILDED WINTER\" 70% OFF LOVENSE DEC 1-31ST",
+      "category": "Nightlife & Entertainment",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514787",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-01T06:30:42.451104+00:00"
+    },
+    {
+      "title": "❤️ *** THE WHISKEY GO ROUND pass the mic  11:00 pm live music",
+      "starts_at": "2026-12-05T23:00:00-08:00",
+      "venue": "Sunshine Daydream",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=8019265",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
     },
     {
       "title": "DJ JADE @ WATERMELON SUGRA CLUB",
@@ -5031,6 +6225,17 @@
       "venue_photo_checked_at": "2026-11-05T18:07:48.894174+00:00"
     },
     {
+      "title": "Grand Opening \"South Of Nowhere\" - Bar Lounge Restaurant Spa - Rock in a bayou",
+      "starts_at": "2026-12-06T04:00:00-08:00",
+      "venue": "South Of Nowhere - Bar Lounge Restaurant Spa - Rock in a bayou",
+      "category": "Nightlife & Entertainment",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514831",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
+    },
+    {
       "title": "Vanellope, 4AM @ Surfside Hideaway",
       "starts_at": "2026-12-06T04:00:00-08:00",
       "venue": "Surfside Hideaway",
@@ -5218,6 +6423,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-10T20:54:56.429465+00:00"
+    },
+    {
+      "title": "🚀 Moonsail Adventures — Sail, Race & Explore!",
+      "starts_at": "2026-12-06T06:00:00-08:00",
+      "venue": "Moonsail",
+      "category": "Miscellaneous",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514853",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-02T02:20:10.378356+00:00"
     },
     {
       "title": "🟢⭐🟢▶ 6am WILL N Le BLANC SINGING LIVE @ ~*SPIRIT OF THE OUTBACK*~ @ Land Down Under",
@@ -5418,6 +6634,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
+    },
+    {
+      "title": "🔥 BIG DADDY'S SUNDAY TAKEOVER WITH DJ LILWEIN & NERI 🔥",
+      "starts_at": "2026-12-06T08:00:00-08:00",
+      "venue": "BIG DADDY'S MUSIC CLUB (PG) 17 YRS OF MUSIC & FUN IN SL",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514878",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-24T13:26:49.137686+00:00"
     },
     {
       "title": "🥶 BRRRRR!!! BABY, IT'S COLD OUTSIDE!! with DJ Jesse @ J & J Crossroads! 🔥",
@@ -5699,6 +6926,17 @@
       "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
     },
     {
+      "title": "11AM - MR LEE LIVE SHOW @ KICKIN CLUB",
+      "starts_at": "2026-12-06T11:00:00-08:00",
+      "venue": "KICKIN CLUB",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514914",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:44:29.688869+00:00"
+    },
+    {
       "title": "ARVORIE, live singer  @ THE NIGHT OWL",
       "starts_at": "2026-12-06T11:00:00-08:00",
       "venue": "M.T. - THE NIGHT OWL",
@@ -5903,13 +7141,13 @@
     {
       "title": "The Monarchs Beyond Realty",
       "starts_at": "2026-12-06T11:00:00-08:00",
-      "venue": "Monarchs \"Beyond Reality\" - Saturday, November 20th @ 4pm slt",
+      "venue": "Monarchs \"Beyond Reality\" - Saturday, December 5th 12pm SLT",
       "category": "Arts & Culture",
       "description": "",
       "url": "https://secondlife.com/my/community/events/event.php?id=9505375",
       "teleport_url": null,
       "official_category": true,
-      "venue_photo_checked_at": "2026-11-16T09:48:58.541264+00:00"
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
     },
     {
       "title": "♫ Anj  @The Stream Team Annual Holiday Event/Streaming Falls 11 AM",
@@ -5965,6 +7203,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T22:52:16.595307+00:00"
+    },
+    {
+      "title": "12PM - ROCKER LIVE SHOW @ KICKIN CLUB",
+      "starts_at": "2026-12-06T12:00:00-08:00",
+      "venue": "KICKIN CLUB",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9489269",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:44:29.688869+00:00"
     },
     {
       "title": "Art Exhibit \"New End\" by Prins  .: PsyGallery :.",
@@ -6386,6 +7635,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T22:52:16.595307+00:00"
+    },
+    {
+      "title": "1PM - MICK MORPORK LIVE SHOW @ KICKIN CLUB",
+      "starts_at": "2026-12-06T13:00:00-08:00",
+      "venue": "KICKIN CLUB",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9489271",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:44:29.688869+00:00"
     },
     {
       "title": "A Limb @ V0XEL",
@@ -6995,13 +8255,13 @@
     {
       "title": "Open Decks - Step Up & Spin (techno / house / psytrance)",
       "starts_at": "2026-12-06T14:30:00-08:00",
-      "venue": "CueSwitch Open Stage - Live DJ, Free Stream & Beach Club",
+      "venue": "Open Stage - CueSwitch (Use Our Free Stream)",
       "category": "Live DJ",
       "description": "",
       "url": "https://secondlife.com/my/community/events/event.php?id=9511949",
       "teleport_url": null,
       "official_category": true,
-      "venue_photo_checked_at": "2026-11-30T01:29:17.996562+00:00"
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
     },
     {
       "title": "Open Mic - Live Acoustic & Electronic",
@@ -8898,6 +10158,17 @@
       "venue_photo_checked_at": "2026-11-29T05:16:22.460283+00:00"
     },
     {
+      "title": "🎄☕ HOLIDAY MONDAY MORNING MAGIC WITH DJ CRAY AT LOVE & HARMONY JAZZ 8 AM SLT ❄️🎶",
+      "starts_at": "2026-12-07T08:00:00-08:00",
+      "venue": "Love&Harmony Jazz Romantic Award Winning Venue",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514899",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
+    },
+    {
       "title": "🐊 WET WILLIES IS WHERE THE GUITARS SCREAM AND THE GOOD TIMES ROLL!",
       "starts_at": "2026-12-07T08:00:00-08:00",
       "venue": "WET WILLIES CLASSIC ROCK CLUB",
@@ -8960,6 +10231,17 @@
       "category": "Live Music",
       "description": "",
       "url": "https://secondlife.com/my/community/events/event.php?id=9510849",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "MON Jazz/Blues Singer👄Arvi👄& the Fab4 @ The Savoy",
+      "starts_at": "2026-12-07T09:00:00-08:00",
+      "venue": "SAVOY BALLROOM - 596 Lenox Ave in Swing Town, Creations Park",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9494878",
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
@@ -9077,6 +10359,17 @@
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
+      "title": "MON Dramatic Twist of Metal by🎤Mr. Lee🎸& Hina @ The Savoy",
+      "starts_at": "2026-12-07T10:00:00-08:00",
+      "venue": "SAVOY BALLROOM - 596 Lenox Ave in Swing Town, Creations Park",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9494879",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
       "title": "MONDAY MOANING \"Wicked Winter Wonderland\" DJ Cat @ The Twisted Orchid Fetish & BDSM Club",
       "starts_at": "2026-12-07T10:00:00-08:00",
       "venue": "Twisted Orchid Fetish & BDSM Club - Dungeons - Events - Hangout",
@@ -9119,6 +10412,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "☕🎄 A HOLIDAY MONDAY MORNING WITH DJ MIKE DEVALLEYFIELD AT LOVE & HARMONY JAZZ 10 AM 🎄☕",
+      "starts_at": "2026-12-07T10:00:00-08:00",
+      "venue": "Love&Harmony Jazz Romantic Award Winning Venue",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514901",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
     },
     {
       "title": "🌴 DJ XiaiX Takes You 🕹️ Back To The 80s! 🕶️ Relive The Memories! 🌵",
@@ -9479,6 +10783,17 @@
       "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
     },
     {
+      "title": "MON Where Music Meets the Flame w/🔥DJ Dragon🔥& Mystique @ The Savoy",
+      "starts_at": "2026-12-07T12:00:00-08:00",
+      "venue": "SAVOY BALLROOM - 596 Lenox Ave in Swing Town, Creations Park",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9494880",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
       "title": "MONDAY AFTERNOON, NOON-6 PM SLT @ ROCKIN ROBIN - 50'S, 60'S, 70'S, 80'S, TO CURRENT",
       "starts_at": "2026-12-07T12:00:00-08:00",
       "venue": "Rockin' Robin @ The PureLife Lodge - Open 24/7",
@@ -9577,6 +10892,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-08T08:11:00.007598+00:00"
+    },
+    {
+      "title": "🎄🎶 MONDAY HOLIDAY MAGIC WITH DJ CHEMAK AT LOVE & HARMONY JAZZ 12 PM SLT ❄️🥂",
+      "starts_at": "2026-12-07T12:00:00-08:00",
+      "venue": "Love&Harmony Jazz Romantic Award Winning Venue",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514903",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
     },
     {
       "title": "🎤 LISA BRUNE LIVE AT CLUB CUPIDUS FROM 12PM 🎤",
@@ -9732,6 +11058,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-11T21:44:11.311782+00:00"
+    },
+    {
+      "title": "Jo Big LIVE @ Agora Stage - Ugly Sweater Contest (1 week free Beach City Villa)",
+      "starts_at": "2026-12-07T13:00:00-08:00",
+      "venue": "Home of The Prodigies",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514849",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
     },
     {
       "title": "ORNY FORCELLA SINGS TODAY AT THE SHEWORTHY",
@@ -10053,6 +11390,28 @@
       "venue_photo_checked_at": "2026-12-03T02:32:44.367850+00:00"
     },
     {
+      "title": "⭐🎵⭐ 2 PM: DJ CRYPTTO BASZ @ The Golden Hour Club ⭐🎵⭐",
+      "starts_at": "2026-12-07T14:00:00-08:00",
+      "venue": "[The Golden Hour Club] * Live Music & Dance *",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514836",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "🎄💕 MONDAY HOLIDAY ROMANCE WITH DJ ALEXANDERTG AT LOVE & HARMONY JAZZ 2 PM SLT ❄️🎶",
+      "starts_at": "2026-12-07T14:00:00-08:00",
+      "venue": "Love&Harmony Jazz Romantic Award Winning Venue",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514904",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
+    },
+    {
       "title": "👑 UPSCALE EXPERIENCE @ [ROUGE] 👑",
       "starts_at": "2026-12-07T14:30:00-08:00",
       "venue": "[ ROUGE ] - Hotel Club Bar & Lounge / Bath & Spa / Luxury Venue",
@@ -10372,6 +11731,28 @@
       "venue_photo_checked_at": "2026-11-09T20:02:41.491728+00:00"
     },
     {
+      "title": "WOLFIE MOONSHADOW  Performs LIVE @  Winterscape - 4pm - Live Singer, Live Music!",
+      "starts_at": "2026-12-07T16:00:00-08:00",
+      "venue": "Winterscape at The Right Chord",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514893",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-29T19:02:25.265818+00:00"
+    },
+    {
+      "title": "🎄💕 MONDAY CHRISTMAS ROMANCE WITH DJ JOHNNY CRASH AT LOVE & HARMONY JAZZ 4 PM SLT ❄️🎶",
+      "starts_at": "2026-12-07T16:00:00-08:00",
+      "venue": "Love&Harmony Jazz Romantic Award Winning Venue",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514905",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
+    },
+    {
       "title": "🎶 DJ Teri - Manic MOAN-day / Requests",
       "starts_at": "2026-12-07T16:00:00-08:00",
       "venue": "Cyber Punk Club",
@@ -10469,6 +11850,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-12-02T15:34:47.431423+00:00"
+    },
+    {
+      "title": "Casaenia Baxton Performs Live at 5pm @ Winterscape - Live Music, Live Performance",
+      "starts_at": "2026-12-07T17:00:00-08:00",
+      "venue": "Winterscape at The Right Chord",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514894",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-29T19:02:25.265818+00:00"
     },
     {
       "title": "DJ Latte @ Cabo Swngers Resort",
@@ -10724,6 +12116,17 @@
       "venue_photo_checked_at": "2026-11-05T18:01:48.881123+00:00"
     },
     {
+      "title": "MON ElectroSwing w/💥DJ Mat💥& Missy @ The Savoy",
+      "starts_at": "2026-12-07T18:00:00-08:00",
+      "venue": "SAVOY BALLROOM - 596 Lenox Ave in Swing Town, Creations Park",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9494886",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
       "title": "MONDAY EVENING, 6 PM-MIDNIGHT SLT @ ROCKIN ROBIN - 50'S, 60'S, 70'S, 80'S, TO CURRENT",
       "starts_at": "2026-12-07T18:00:00-08:00",
       "venue": "Rockin' Robin @ The PureLife Lodge - Open 24/7",
@@ -10799,6 +12202,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "SUJEITO Performs LIVE @ Winterscape - 6pm , Live Singer, Live Music!",
+      "starts_at": "2026-12-07T18:00:00-08:00",
+      "venue": "Winterscape at The Right Chord",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514895",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-29T19:02:25.265818+00:00"
     },
     {
       "title": "Sassy Nitely is live @ The Black Diamond",
@@ -10931,6 +12345,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-08T08:11:00.007598+00:00"
+    },
+    {
+      "title": "🎄🎶 MONDAY HOLIDAY ENCHANTMENT WITH DJ JACKIE AT LOVE & HARMONY JAZZ AT 6 PM SLT ❄️💕",
+      "starts_at": "2026-12-07T18:00:00-08:00",
+      "venue": "Love&Harmony Jazz Romantic Award Winning Venue",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514906",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
     },
     {
       "title": "🏳️‍⚧️🏳️‍🌈Tonight: DJ Starfall at Heart of Gold 🏳️‍🌈🏳️‍⚧️",
@@ -11564,6 +12989,17 @@
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
+      "title": "✨🎶 NEVER-ENDING CHRISTMAS MAGIC AT THE AWARD-WINNING LOVE & HARMONY JAZZ ROMANTIC🎶✨",
+      "starts_at": "2026-12-08T00:00:00-08:00",
+      "venue": "Love&Harmony Jazz Romantic Award Winning Venue",
+      "category": "Nightlife & Entertainment",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514909",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
+    },
+    {
       "title": "🎧 BIG DADDY'S TUE DJ TUNES 70'S 80'S 90'S CLUB DANCE ROCK MUSIC 70S 80S 90S BIG DADDYS COUNTRY",
       "starts_at": "2026-12-08T00:00:00-08:00",
       "venue": "BIG DADDY'S MUSIC CLUB (PG) 17 YRS OF MUSIC & FUN IN SL",
@@ -11954,6 +13390,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-18T10:15:06.796490+00:00"
+    },
+    {
+      "title": "🎄☕ TUESDAY HOLIDAY MORNING MAGIC WITH DJ MIKE AT LOVE & HARMONY JAZZ 8 AM SLT ❄️🎶",
+      "starts_at": "2026-12-08T08:00:00-08:00",
+      "venue": "Love&Harmony Jazz Romantic Award Winning Venue",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514910",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
     },
     {
       "title": "🎧 Go 🕹️ Back To The 80s! 🕶️ The Heart Of The 80s 💖 In Second Life 🎶",
@@ -12568,6 +14015,17 @@
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
+      "title": "TUE Latin Soul / Classic Elegance by🎤👄Iseabal Boyle💕& ????? @ The Savoy",
+      "starts_at": "2026-12-08T12:00:00-08:00",
+      "venue": "SAVOY BALLROOM - 596 Lenox Ave in Swing Town, Creations Park",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9492499",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
       "title": "TUESDAY AFTERNOON, NOON-6 PM SLT @ ROCKIN ROBIN - 50'S, 60'S, 70'S, 80'S, TO CURRENT",
       "starts_at": "2026-12-08T12:00:00-08:00",
       "venue": "Rockin' Robin @ The PureLife Lodge - Open 24/7",
@@ -12756,6 +14214,17 @@
       "venue_photo_checked_at": "2026-11-24T00:02:58.331853+00:00"
     },
     {
+      "title": "SAVANNAH CORONET Performs LIVE @ Winterscape - 1pm - Live Singer, Live Performance!",
+      "starts_at": "2026-12-08T13:00:00-08:00",
+      "venue": "Winterscape at The Right Chord",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514896",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-29T19:02:25.265818+00:00"
+    },
+    {
       "title": "SOME T JUP LIVE AT ROMANTICA PARK, ROMANTICA",
       "starts_at": "2026-12-08T13:00:00-08:00",
       "venue": "Romance Park,Dancing,,Weddings,Proposal,Love,Romantic Gardens,",
@@ -12777,6 +14246,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
+    },
+    {
+      "title": "TUE DJ LadyJo💋The Passionate DJ💕& ????? @ The Savoy",
+      "starts_at": "2026-12-08T13:00:00-08:00",
+      "venue": "SAVOY BALLROOM - 596 Lenox Ave in Swing Town, Creations Park",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9492501",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
       "title": "WYTCHWHISPER, live singer  @ THE NIGHT OWL",
@@ -12922,6 +14402,17 @@
       "venue_photo_checked_at": "2026-12-01T15:27:37.488591+00:00"
     },
     {
+      "title": "GRACE LOUDON Performs LIVE @ Winterscape - 2pm - Live Singer, Live Performance!",
+      "starts_at": "2026-12-08T14:00:00-08:00",
+      "venue": "Winterscape at The Right Chord",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514897",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-29T19:02:25.265818+00:00"
+    },
+    {
       "title": "Jess Rabbit live at The Dawn Star",
       "starts_at": "2026-12-08T14:00:00-08:00",
       "venue": "The Dawn Star",
@@ -13001,6 +14492,17 @@
       "venue_photo_checked_at": "2026-11-16T15:14:26.880357+00:00"
     },
     {
+      "title": "🎄💕 TUESDAY HOLIDAY ROMANCE WITH DJ ALEXANDERTG AT LOVE & HARMONY JAZZ 2 PM SLT ❄️🎶",
+      "starts_at": "2026-12-08T14:00:00-08:00",
+      "venue": "Love&Harmony Jazz Romantic Award Winning Venue",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514912",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
+    },
+    {
       "title": "🔥 DJ Lucifer's 🔥 Got The Hottest Beats On The Streets At 💥 INdustry! 💥",
       "starts_at": "2026-12-08T14:00:00-08:00",
       "venue": "[IN]dustry Nightclub <> www.INdustryClubSL.com",
@@ -13045,6 +14547,17 @@
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
+      "title": "Justine Johndory Performs LIVE @ Winterscape - 3pm - Live Singer, Live Performance!",
+      "starts_at": "2026-12-08T15:00:00-08:00",
+      "venue": "Winterscape at The Right Chord",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514898",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-29T19:02:25.265818+00:00"
+    },
+    {
       "title": "MISCHIEFLY TWISTED TUESDAY \"Playing Reindeer games\" DJ Kaze @ The Twisted Orchid Fetish & BDSM Club",
       "starts_at": "2026-12-08T15:00:00-08:00",
       "venue": "Twisted Orchid Fetish & BDSM Club - Dungeons - Events - Hangout",
@@ -13087,6 +14600,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-12-05T09:02:50.225841+00:00"
+    },
+    {
+      "title": "4PM EVA FAE SINGS TODAY AT THE SHEWORTHY",
+      "starts_at": "2026-12-08T16:00:00-08:00",
+      "venue": "102 Peaceful Peak",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514943",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
     },
     {
       "title": "4PM SLT THE SIGNAL SCREAMS: DANCE PARTY @ CEMETERIUM",
@@ -13199,6 +14723,17 @@
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
+      "title": "LIZ ADAY PERFORMS LIVE @ Winterscape 4pm - Live SInger, Live Performance",
+      "starts_at": "2026-12-08T16:00:00-08:00",
+      "venue": "Winterscape at The Right Chord",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514900",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-29T19:02:25.265818+00:00"
+    },
+    {
       "title": "MRMULTI WRITER AND FRIENDS LIVE  AT CAFE MUSIQUE",
       "starts_at": "2026-12-08T16:00:00-08:00",
       "venue": "Cafe Musique",
@@ -13252,6 +14787,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-10T23:45:56.087455+00:00"
+    },
+    {
+      "title": "❄️🎶💕 DECEMBER ROMANCE WITH DJ JOHNNY CRASH TUESDAY AT 4 PM SLT 💕🎶❄️",
+      "starts_at": "2026-12-08T16:00:00-08:00",
+      "venue": "Love&Harmony Jazz Romantic Award Winning Venue",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514913",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
     },
     {
       "title": "🌮🍹 TACOS & TEQUILA TUESDAY WITH DJ RIVER @ RRW! 🛼🔥",
@@ -13760,6 +15306,17 @@
       "venue_photo_checked_at": "2026-11-05T17:44:29.688869+00:00"
     },
     {
+      "title": "TUE - DISCO Down w/ 💥DJ Mat💥& Questa @ The Savoy",
+      "starts_at": "2026-12-08T18:00:00-08:00",
+      "venue": "SAVOY BALLROOM - 596 Lenox Ave in Swing Town, Creations Park",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9492504",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
       "title": "TUESDAY EVENING, 6 PM-MIDNIGHT SLT @ ROCKIN ROBIN - 50'S, 60'S, 70'S, 80'S, TO CURRENT",
       "starts_at": "2026-12-08T18:00:00-08:00",
       "venue": "Rockin' Robin @ The PureLife Lodge - Open 24/7",
@@ -13901,6 +15458,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "🎄💕 TUESDAY HOLIDAY ENCHANTMENT WITH DJ MADONNA AT LOVE & HARMONY JAZZ 6 PM SLT ❄️🎶",
+      "starts_at": "2026-12-08T18:00:00-08:00",
+      "venue": "Love&Harmony Jazz Romantic Award Winning Venue",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514915",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
     },
     {
       "title": "🎧 DJ Angelo Goes 🕹️ Back To The 80s 🕶️ With The Most Tubular Tuesday Tunes! 🎶",
@@ -15344,6 +16912,17 @@
       "venue_photo_checked_at": "2026-11-08T08:11:00.007598+00:00"
     },
     {
+      "title": ">",
+      "starts_at": "2026-12-09T11:00:00-08:00",
+      "venue": "Lowlands Connection",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514892",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
+    },
+    {
       "title": "COME JAM WITH EVAN WILLIAMS (UTAH COWBOY) AT CAFE MUSIQUE",
       "starts_at": "2026-12-09T11:00:00-08:00",
       "venue": "Cafe Musique",
@@ -15877,6 +17456,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-25T19:02:21.807545+00:00"
+    },
+    {
+      "title": "ORNY FORCELLA Performs  at 1pm @ Winterscape , Live Music, Live Performance",
+      "starts_at": "2026-12-09T13:00:00-08:00",
+      "venue": "Winterscape at The Right Chord",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514902",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-29T19:02:25.265818+00:00"
     },
     {
       "title": "TAY LIVE AT CAFE MUSIQUE!",
@@ -23705,6 +25295,19 @@
       "venue_photo_checked_at": "2026-11-08T08:11:00.007598+00:00"
     },
     {
+      "title": "::: 4:00AM ALEY KAT LIVE @ THE RAFT",
+      "starts_at": "2026-12-12T04:00:00-08:00",
+      "venue": "the RAFT Live Music & More",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=8392984",
+      "teleport_url": null,
+      "official_category": true,
+      "image_url": "https://picture-service.secondlife.com/ffaba1a5-18ca-a89b-1704-f87fad200456/256x192.jpg",
+      "image_source": "official_event_photo",
+      "venue_photo_checked_at": "2026-11-05T17:44:29.688869+00:00"
+    },
+    {
       "title": "DJ Y4N @ WATERMELON SUGAR CLUB",
       "starts_at": "2026-12-12T04:00:00-08:00",
       "venue": "WATERMELON SUGAR COUNTRY",
@@ -23892,6 +25495,28 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-24T05:18:59.636226+00:00"
+    },
+    {
+      "title": "ELLIE BRINGS HER SMOOTH VOCALS TO  CAFE MUSIQUE",
+      "starts_at": "2026-12-12T08:00:00-08:00",
+      "venue": "Cafe Musique",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=7547622",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "MIKE CARNELL LIVE IN DUBLIN!",
+      "starts_at": "2026-12-12T08:00:00-08:00",
+      "venue": "The Blarney Stone - Irish Pub",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=8355758",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:44:29.688869+00:00"
     },
     {
       "title": "Sunriser Sub-Bass with the Asain duo 8-10AM SLT",
@@ -24351,6 +25976,28 @@
       "maturity": "Unspecified",
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T17:44:29.688869+00:00"
+    },
+    {
+      "title": "DarkHeat - DJ Trasee - New Wave",
+      "starts_at": "2026-12-12T12:00:00-08:00",
+      "venue": "DARKHEAT EST:2007 - BDSM Education sim and  D/s Community",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514845",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T18:07:48.894174+00:00"
+    },
+    {
+      "title": "Grinchmas at Kickin Boots",
+      "starts_at": "2026-12-12T12:00:00-08:00",
+      "venue": "Kickin' Boots",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514948",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-06T04:00:47.976295+00:00"
     },
     {
       "title": "Intimate Currents:  A Cabo Conversation Series @ Cabo Swingers' Resort",
@@ -24910,13 +26557,13 @@
     {
       "title": "RE-LAUNCH PARTY@DREAM'S PURPLE HAZE CLUB!!",
       "starts_at": "2026-12-12T14:00:00-08:00",
-      "venue": "*DREAMS* by PURPLE HAZE V.I.P GENTLEMEN CLUB**",
+      "venue": "PURPLE HAZE V.I.P GENTLEMEN CLUB**",
       "category": "Nightlife & Entertainment",
       "description": "",
       "url": "https://secondlife.com/my/community/events/event.php?id=9514703",
       "teleport_url": null,
       "official_category": true,
-      "venue_photo_checked_at": "2026-12-05T09:02:50.225841+00:00"
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
     },
     {
       "title": "RONA SINGER LIVE AT ROMANTICA PARK, ROMANTICA",
@@ -24925,6 +26572,17 @@
       "category": "Live Music",
       "description": "",
       "url": "https://secondlife.com/my/community/events/event.php?id=9476995",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "SAT Smooth Variety by🎤Aint🎤& Joyce @ The Savoy",
+      "starts_at": "2026-12-12T14:00:00-08:00",
+      "venue": "SAVOY BALLROOM - 596 Lenox Ave in Swing Town, Creations Park",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9500527",
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
@@ -25436,6 +27094,17 @@
       "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
     },
     {
+      "title": "NOHJ MARTINEK",
+      "starts_at": "2026-12-12T17:00:00-08:00",
+      "venue": "UNDER THE SOUTHERN CROSS-AUSTRALIA",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514857",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T19:03:36.679412+00:00"
+    },
+    {
       "title": "🎶🔥 SATURDAY VIBES WITH DJ JOHN KY @ RRW ROOFTOP!",
       "starts_at": "2026-12-12T17:00:00-08:00",
       "venue": "Roll R Way Entertainment",
@@ -25511,6 +27180,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "DJ  ALLEN SQUISHY BEAR WILDER @ UNDER THE SOUTHERN CRSS",
+      "starts_at": "2026-12-12T18:00:00-08:00",
+      "venue": "UNDER THE SOUTHERN CROSS-AUSTRALIA",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514863",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T19:03:36.679412+00:00"
     },
     {
       "title": "DJ Bela and Baddog at the Hammerhead Beach Club.",
@@ -26159,6 +27839,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-08T08:11:00.007598+00:00"
+    },
+    {
+      "title": "DJ AIRCA @ UNDER THE SOUTHERN CROSS",
+      "starts_at": "2026-12-12T20:00:00-08:00",
+      "venue": "UNDER THE SOUTHERN CROSS-AUSTRALIA",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514870",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T19:03:36.679412+00:00"
     },
     {
       "title": "DJ DC @ WATERMELON SUGAR CLUB",
@@ -26827,6 +28518,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "🔥 BIG DADDY'S SUNDAY TAKEOVER WITH DJ LILWEIN & NERI 🔥",
+      "starts_at": "2026-12-13T08:00:00-08:00",
+      "venue": "BIG DADDY'S MUSIC CLUB (PG) 17 YRS OF MUSIC & FUN IN SL",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514879",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-24T13:26:49.137686+00:00"
     },
     {
       "title": "DJ Munaye live at The Dawn Star",
@@ -27580,13 +29282,13 @@
     {
       "title": "Open Decks - Step Up & Spin (techno / house / psytrance)",
       "starts_at": "2026-12-13T14:30:00-08:00",
-      "venue": "CueSwitch Open Stage - Live DJ, Free Stream & Beach Club",
+      "venue": "Open Stage - CueSwitch (Use Our Free Stream)",
       "category": "Live DJ",
       "description": "",
       "url": "https://secondlife.com/my/community/events/event.php?id=9511950",
       "teleport_url": null,
       "official_category": true,
-      "venue_photo_checked_at": "2026-11-30T01:29:17.996562+00:00"
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
     },
     {
       "title": "Open Mic - Live Acoustic & Electronic",
@@ -29523,6 +31225,17 @@
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
+      "title": "MON Smooth Variety by🎤Aint🎤& Joyce @ The Savoy",
+      "starts_at": "2026-12-14T15:00:00-08:00",
+      "venue": "SAVOY BALLROOM - 596 Lenox Ave in Swing Town, Creations Park",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9501185",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
       "title": "COME JOIN THE MONDAY MAYHEM WITH DJ MADMAN JOHN",
       "starts_at": "2026-12-14T16:00:00-08:00",
       "venue": "Muddy's Music Cafe & Radio (PG) Where Everyone Knows Your Name",
@@ -29606,6 +31319,17 @@
       "category": "Live Music",
       "description": "",
       "url": "https://secondlife.com/my/community/events/event.php?id=9499381",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "MON Variety Singer🎤Helena Navarita🎤& Joyce @ The Savoy",
+      "starts_at": "2026-12-14T16:00:00-08:00",
+      "venue": "SAVOY BALLROOM - 596 Lenox Ave in Swing Town, Creations Park",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9492494",
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
@@ -29719,6 +31443,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-28T05:10:57.572487+00:00"
+    },
+    {
+      "title": "MON Acoustic Illumination by👄Chandrita🎸& GreyWolf @ The Savoy",
+      "starts_at": "2026-12-14T17:00:00-08:00",
+      "venue": "SAVOY BALLROOM - 596 Lenox Ave in Swing Town, Creations Park",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514911",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
       "title": "Open Mic at The Gallery",
@@ -30858,6 +32593,17 @@
       "category": "Live Music",
       "description": "",
       "url": "https://secondlife.com/my/community/events/event.php?id=9513653",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "TUE🎤👄Lisbitt💕The Andalusian & ????? @ The Savoy",
+      "starts_at": "2026-12-15T11:00:00-08:00",
+      "venue": "SAVOY BALLROOM - 596 Lenox Ave in Swing Town, Creations Park",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9492498",
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
@@ -33335,6 +35081,17 @@
       "venue_photo_checked_at": "2026-11-25T19:02:21.807545+00:00"
     },
     {
+      "title": "MissTrish Singing Live at Le Mandarin ♫",
+      "starts_at": "2026-12-16T13:00:00-08:00",
+      "venue": "LE MANDARIN",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514840",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
+    },
+    {
       "title": "The Space Cadets Live @ Mystery",
       "starts_at": "2026-12-16T13:00:00-08:00",
       "venue": "Mystery @ Olberlos",
@@ -34828,6 +36585,17 @@
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
+      "title": "DJ XAN @ WATERMELON SUGAR CLUB",
+      "starts_at": "2026-12-17T02:00:00-08:00",
+      "venue": "WATERMELON SUGAR COUNTRY",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514918",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-14T21:46:10.992131+00:00"
+    },
+    {
       "title": "~~JOHNNY BELLOWS Live @ The Music Hive at 2am~~",
       "starts_at": "2026-12-17T02:00:00-08:00",
       "venue": "The Music Hive",
@@ -34917,6 +36685,17 @@
       "maturity": "Unspecified",
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "DJ DANGER @ WATERMELON SUGAR CLUB",
+      "starts_at": "2026-12-17T04:00:00-08:00",
+      "venue": "WATERMELON SUGAR COUNTRY",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514919",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-14T21:46:10.992131+00:00"
     },
     {
       "title": "DJ HARRY Spin Blues at Fogbound",
@@ -35066,6 +36845,17 @@
       "venue_photo_checked_at": "2026-11-28T05:10:57.572487+00:00"
     },
     {
+      "title": "DJ CHARLEY  @ WATERMELON SUGAR CLUB",
+      "starts_at": "2026-12-17T08:00:00-08:00",
+      "venue": "WATERMELON SUGAR COUNTRY",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514921",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-14T21:46:10.992131+00:00"
+    },
+    {
       "title": "DJ Chief and Host Eve",
       "starts_at": "2026-12-17T08:00:00-08:00",
       "venue": "Honey Badger Club",
@@ -35164,6 +36954,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-12-05T00:57:54.091711+00:00"
+    },
+    {
+      "title": "DJ ARIANNA @ WATERMELON SUGAR CLUB",
+      "starts_at": "2026-12-17T10:00:00-08:00",
+      "venue": "WATERMELON SUGAR COUNTRY",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514922",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-14T21:46:10.992131+00:00"
     },
     {
       "title": "DJ DAMON HERE AT EYE CANDY MUSIC CLUB THRURSDAY MORNING 10AM-12PM",
@@ -35275,6 +37076,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-30T15:19:00.875471+00:00"
+    },
+    {
+      "title": "DJ ALAM @ WATERMELON SUGAR CLUB",
+      "starts_at": "2026-12-17T12:00:00-08:00",
+      "venue": "WATERMELON SUGAR COUNTRY",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514924",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-14T21:46:10.992131+00:00"
     },
     {
       "title": "DJ Madison live at The Dawn Star",
@@ -35466,6 +37278,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "DJ BILLY @ WATERMELON SUGRA CLUB",
+      "starts_at": "2026-12-17T14:00:00-08:00",
+      "venue": "WATERMELON SUGAR COUNTRY",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514925",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-14T21:46:10.992131+00:00"
     },
     {
       "title": "DJ Bri  @ Cabo Swingers'",
@@ -35664,6 +37487,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T17:44:29.688869+00:00"
+    },
+    {
+      "title": "DJ C YM @ WATERMELON SUGAR club",
+      "starts_at": "2026-12-17T16:00:00-08:00",
+      "venue": "WATERMELON SUGAR COUNTRY",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514926",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-14T21:46:10.992131+00:00"
     },
     {
       "title": "DJ CELLIE @ THE VOID",
@@ -36016,6 +37850,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
+    },
+    {
+      "title": "DJ TALON @ WATERMELON SUGAR CLUB",
+      "starts_at": "2026-12-17T18:00:00-08:00",
+      "venue": "WATERMELON SUGAR COUNTRY",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514927",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-14T21:46:10.992131+00:00"
     },
     {
       "title": "Frosthaven by Dream Seeker Estates",
@@ -36480,6 +38325,17 @@
       "venue_photo_checked_at": "2026-11-05T17:23:15.842349+00:00"
     },
     {
+      "title": "DJ HOPE @ WATERMELON SUGAR CLUB",
+      "starts_at": "2026-12-17T20:00:00-08:00",
+      "venue": "WATERMELON SUGAR COUNTRY",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514928",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-14T21:46:10.992131+00:00"
+    },
+    {
       "title": "DJ Tess Is Going 🕹️ Back To The 80s! 🕶️ For A Totally 80s Party!",
       "starts_at": "2026-12-17T20:00:00-08:00",
       "venue": "Back To The 80s Nightclub <> www.BackToThe80s.club",
@@ -36634,6 +38490,17 @@
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
+      "title": "DJ BELLA @ WATERMELON SUGAR CLUB",
+      "starts_at": "2026-12-17T22:00:00-08:00",
+      "venue": "WATERMELON SUGAR COUNTRY",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514929",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-14T21:46:10.992131+00:00"
+    },
+    {
       "title": "DJ VALI W/PIFFY BLUES FUSION AT HOTLANTA BLUES CLUB 8-10 PM!",
       "starts_at": "2026-12-17T22:00:00-08:00",
       "venue": "Hotlanta Blues",
@@ -36687,6 +38554,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "DJ JADE @ WATERMELON SUGAR CLUB",
+      "starts_at": "2026-12-18T00:00:00-08:00",
+      "venue": "WATERMELON SUGAR COUNTRY",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514930",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-14T21:46:10.992131+00:00"
     },
     {
       "title": "LIVE DJ THIS EARLY MORNING HERE AT EYE CANDY MUSIC CLUB",
@@ -36767,6 +38645,17 @@
       "maturity": "Unspecified",
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
+    },
+    {
+      "title": "DJ XAN @ WATERMELON SUGAR CLUB",
+      "starts_at": "2026-12-18T02:00:00-08:00",
+      "venue": "WATERMELON SUGAR COUNTRY",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514931",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-14T21:46:10.992131+00:00"
     },
     {
       "title": "THE BOYS ARE BACK IN TOWN. DJ ROBBIE AND JP 2 AM TO 4 A.M.",
@@ -36852,6 +38741,17 @@
       "venue_photo_checked_at": "2026-12-05T00:57:54.091711+00:00"
     },
     {
+      "title": "DJ DALTON @ WATERMELON SUGAR CLUB",
+      "starts_at": "2026-12-18T04:00:00-08:00",
+      "venue": "WATERMELON SUGAR COUNTRY",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514932",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-14T21:46:10.992131+00:00"
+    },
+    {
       "title": "DJ Y4N HERE AT EYE CANDY MUSIC CLUB 4am-6am",
       "starts_at": "2026-12-18T04:00:00-08:00",
       "venue": "Eye Candy Music Club",
@@ -36895,6 +38795,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "DJ SOY @ WATERMELON SUGAR CLUB",
+      "starts_at": "2026-12-18T06:00:00-08:00",
+      "venue": "WATERMELON SUGAR COUNTRY",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514933",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-14T21:46:10.992131+00:00"
     },
     {
       "title": "FRIDAY at The Delfina Club: Officially Unhinged Night",
@@ -36988,6 +38899,17 @@
       "venue_photo_checked_at": "2026-11-10T07:20:06.186373+00:00"
     },
     {
+      "title": "DJ CALAMITY @ WATERMELON SUGAR CLUB",
+      "starts_at": "2026-12-18T08:00:00-08:00",
+      "venue": "WATERMELON SUGAR COUNTRY",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514934",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-14T21:46:10.992131+00:00"
+    },
+    {
       "title": "DJ LadyStar with Host Void at the Void",
       "starts_at": "2026-12-18T08:00:00-08:00",
       "venue": "The Void",
@@ -37078,6 +39000,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T17:44:29.688869+00:00"
+    },
+    {
+      "title": "DJ ARIANNA @ WATERMLEON USGAR CLUB",
+      "starts_at": "2026-12-18T10:00:00-08:00",
+      "venue": "WATERMELON SUGAR COUNTRY",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514935",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-14T21:46:10.992131+00:00"
     },
     {
       "title": "DJ IRE HERE AT EYE CANDY MUSIC CLUB 10AM-12PM",
@@ -37884,6 +39817,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-16T03:04:27.368430+00:00"
+    },
+    {
+      "title": "MissTrish Singing Live at Nevermore ♫",
+      "starts_at": "2026-12-18T16:00:00-08:00",
+      "venue": "Nevermore - Where Music Comes to Life!",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514841",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
     },
     {
       "title": "Mizzi, 4PM @ Surfside Hideaway",
@@ -38791,6 +40735,17 @@
       "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
     },
     {
+      "title": "...2am slt. JPeabody live @ Alley Catz Club",
+      "starts_at": "2026-12-19T02:00:00-08:00",
+      "venue": "ACC/AML Alley Catz Club https://jpeabody.org/",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9497240",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
+    },
+    {
       "title": "MUDDY'S  AUSTRALIAN DYNAMIC DUO   DJ TOOHEY & JP 2 TO 4 A.M.",
       "starts_at": "2026-12-19T02:00:00-08:00",
       "venue": "Muddy's Music Cafe & Radio (PG) Where Everyone Knows Your Name",
@@ -38949,6 +40904,17 @@
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
+      "title": "WillnWill LIVE at Moonlight Grove/Cafe Musique - 7AM SLT",
+      "starts_at": "2026-12-19T07:00:00-08:00",
+      "venue": "Cafe Musique",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9320895",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
       "title": "DJ FallenX & his Hostess Barbara",
       "starts_at": "2026-12-19T08:00:00-08:00",
       "venue": "The Void",
@@ -38958,6 +40924,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-24T05:18:59.636226+00:00"
+    },
+    {
+      "title": "LLUIS INDIGO LIVE at Moonlight Grove/Cafe Musique at 8AM SLT",
+      "starts_at": "2026-12-19T08:00:00-08:00",
+      "venue": "Cafe Musique",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9320902",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
       "title": "The Twinkling Market - Weekend Breedables Market",
@@ -38977,6 +40954,17 @@
       "category": "Nightlife & Entertainment",
       "description": "",
       "url": "https://secondlife.com/my/community/events/event.php?id=9514816",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "ROXANNE YSABEL LIVE at Cafe Musique/Moonlight Grove",
+      "starts_at": "2026-12-19T09:00:00-08:00",
+      "venue": "Cafe Musique",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9320906",
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
@@ -39059,6 +41047,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-07T17:44:56.164310+00:00"
+    },
+    {
+      "title": "ROBIN MAY BRINGS SOUNDSCAPES TO MOTION AT CAFE MUSIQUE",
+      "starts_at": "2026-12-19T10:00:00-08:00",
+      "venue": "Cafe Musique",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=7572140",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
       "title": "SIZZLE IT UP WITH DJ EXTRA",
@@ -39273,6 +41272,17 @@
       "maturity": "Unspecified",
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T17:44:29.688869+00:00"
+    },
+    {
+      "title": "Grinchmas at Kickin Boots",
+      "starts_at": "2026-12-19T12:00:00-08:00",
+      "venue": "Kickin' Boots",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514949",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-06T04:00:47.976295+00:00"
     },
     {
       "title": "Intimate Currents:  A Cabo Conversation Series @ Cabo Swingers' Resort",
@@ -39679,13 +41689,13 @@
     {
       "title": "RE-LAUNCH PARTY@DREAM'S PURPLE HAZE CLUB!!",
       "starts_at": "2026-12-19T14:00:00-08:00",
-      "venue": "*DREAMS* by PURPLE HAZE V.I.P GENTLEMEN CLUB**",
+      "venue": "PURPLE HAZE V.I.P GENTLEMEN CLUB**",
       "category": "Nightlife & Entertainment",
       "description": "",
       "url": "https://secondlife.com/my/community/events/event.php?id=9514704",
       "teleport_url": null,
       "official_category": true,
-      "venue_photo_checked_at": "2026-12-05T09:02:50.225841+00:00"
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
     },
     {
       "title": "Saturday Nights Rock at the Den 2-10pm",
@@ -39996,6 +42006,17 @@
       "venue_photo_checked_at": "2026-11-07T01:06:41.925455+00:00"
     },
     {
+      "title": "NOHJ MARTINEK",
+      "starts_at": "2026-12-19T17:00:00-08:00",
+      "venue": "UNDER THE SOUTHERN CROSS-AUSTRALIA",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514858",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T19:03:36.679412+00:00"
+    },
+    {
       "title": "🎵 AMBERLE @Hazardous Inc.",
       "starts_at": "2026-12-19T17:00:00-08:00",
       "venue": "Hazardous",
@@ -40049,6 +42070,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "DJ  ALLEN SQUISHY BEAR WILDER @ UNDER THE SOUTHERN CRSS",
+      "starts_at": "2026-12-19T18:00:00-08:00",
+      "venue": "UNDER THE SOUTHERN CROSS-AUSTRALIA",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514864",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T19:03:36.679412+00:00"
     },
     {
       "title": "DJ Bela and Baddog at the Hammerhead Beach Club.",
@@ -40903,6 +42935,17 @@
       "venue_photo_checked_at": "2026-11-05T17:44:29.688869+00:00"
     },
     {
+      "title": "🔥 BIG DADDY'S SUNDAY TAKEOVER WITH DJ LILWEIN & NERI 🔥",
+      "starts_at": "2026-12-20T08:00:00-08:00",
+      "venue": "BIG DADDY'S MUSIC CLUB (PG) 17 YRS OF MUSIC & FUN IN SL",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514880",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-24T13:26:49.137686+00:00"
+    },
+    {
       "title": "FULL PERM MESH by Llola Lane.. Christmas holiday",
       "starts_at": "2026-12-20T09:00:00-08:00",
       "venue": "*FULL PERM MESH by Llola Lane* https://tinyurl.com/5w4thdrn",
@@ -40982,6 +43025,17 @@
       "maturity": "Unspecified",
       "official_category": true,
       "venue_photo_checked_at": "2026-11-24T04:09:21.723230+00:00"
+    },
+    {
+      "title": "11AM - MR LEE LIVE SHOW @ KICKIN CLUB",
+      "starts_at": "2026-12-20T11:00:00-08:00",
+      "venue": "KICKIN CLUB",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9489267",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:44:29.688869+00:00"
     },
     {
       "title": "DJ  BB BALDERDASH at FOGBOUND BLUES",
@@ -41085,6 +43139,28 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-30T15:19:00.875471+00:00"
+    },
+    {
+      "title": "12PM - ROCKER LIVE SHOW @ KICKIN CLUB",
+      "starts_at": "2026-12-20T12:00:00-08:00",
+      "venue": "KICKIN CLUB",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514916",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:44:29.688869+00:00"
+    },
+    {
+      "title": "12PM GABRIELL DUBRATT SINGS TODAY AT THE SHEWORTHY",
+      "starts_at": "2026-12-20T12:00:00-08:00",
+      "venue": "The Sheworthy",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514936",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
     },
     {
       "title": "Art Exhibit \"New End\" by Prins  .: PsyGallery :.",
@@ -41280,6 +43356,28 @@
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
+      "title": "1PM - MICK MORPORK LIVE SHOW @ KICKIN CLUB",
+      "starts_at": "2026-12-20T13:00:00-08:00",
+      "venue": "KICKIN CLUB",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514917",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:44:29.688869+00:00"
+    },
+    {
+      "title": "1PM LILY ZANE SINGS TODAY AT THE SHEWORTHY",
+      "starts_at": "2026-12-20T13:00:00-08:00",
+      "venue": "The Sheworthy",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514937",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
+    },
+    {
       "title": "A Formal Affair - Romantic Ballroom",
       "starts_at": "2026-12-20T13:00:00-08:00",
       "venue": "Apotheosis",
@@ -41322,6 +43420,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-24T04:09:21.723230+00:00"
+    },
+    {
+      "title": "Monay sings live @ The Breakfast Club Opening Party",
+      "starts_at": "2026-12-20T13:00:00-08:00",
+      "venue": ":: TBFC ~ Magic Valley - \"The Breakfast Club\"~ ::",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514848",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
     },
     {
       "title": "Sunday Sessions · Mapoo Little Live at Anchorbury Harbor",
@@ -41412,6 +43521,17 @@
       "venue_photo_checked_at": "2026-11-10T12:03:30.735038+00:00"
     },
     {
+      "title": "KATIA (katiaportugal) sings live @ The Breakfast Club Opening Party",
+      "starts_at": "2026-12-20T14:00:00-08:00",
+      "venue": ":: TBFC ~ Magic Valley - \"The Breakfast Club\"~ ::",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514851",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
+    },
+    {
       "title": "Name that Tune and trivia at Sharon's Diner with Ruth",
       "starts_at": "2026-12-20T14:00:00-08:00",
       "venue": "::: Sharon's Diner - Trivia! :::",
@@ -41447,13 +43567,13 @@
     {
       "title": "Open Decks - Step Up & Spin (techno / house / psytrance)",
       "starts_at": "2026-12-20T14:30:00-08:00",
-      "venue": "CueSwitch Open Stage - Live DJ, Free Stream & Beach Club",
+      "venue": "Open Stage - CueSwitch (Use Our Free Stream)",
       "category": "Live DJ",
       "description": "",
       "url": "https://secondlife.com/my/community/events/event.php?id=9511951",
       "teleport_url": null,
       "official_category": true,
-      "venue_photo_checked_at": "2026-11-30T01:29:17.996562+00:00"
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
     },
     {
       "title": "Open Mic - Live Acoustic & Electronic",
@@ -41465,6 +43585,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-29T09:00:37.327402+00:00"
+    },
+    {
+      "title": "DJ Ljubaman live @ The Breakfast Club Opening Party",
+      "starts_at": "2026-12-20T15:00:00-08:00",
+      "venue": ":: TBFC ~ Magic Valley - \"The Breakfast Club\"~ ::",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514852",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
     },
     {
       "title": "Winter Solstice Annual Ball",
@@ -49050,6 +51181,17 @@
       "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
     },
     {
+      "title": "...2am slt. JPeabody live @ Alley Catz Club",
+      "starts_at": "2026-12-26T02:00:00-08:00",
+      "venue": "ACC/AML Alley Catz Club https://jpeabody.org/",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9497241",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
+    },
+    {
       "title": "MUDDY'S  AUSTRALIAN DYNAMIC DUO   DJ TOOHEY & JP 2 TO 4 A.M.",
       "starts_at": "2026-12-26T02:00:00-08:00",
       "venue": "Muddy's Music Cafe & Radio (PG) Where Everyone Knows Your Name",
@@ -49595,13 +51737,13 @@
     {
       "title": "RE-LAUNCH PARTY@DREAM'S PURPLE HAZE CLUB!!",
       "starts_at": "2026-12-26T14:00:00-08:00",
-      "venue": "*DREAMS* by PURPLE HAZE V.I.P GENTLEMEN CLUB**",
+      "venue": "PURPLE HAZE V.I.P GENTLEMEN CLUB**",
       "category": "Nightlife & Entertainment",
       "description": "",
       "url": "https://secondlife.com/my/community/events/event.php?id=9514705",
       "teleport_url": null,
       "official_category": true,
-      "venue_photo_checked_at": "2026-12-05T09:02:50.225841+00:00"
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
     },
     {
       "title": "Saturday Nights Rock at the Den 2-10pm",
@@ -49817,6 +51959,17 @@
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
+      "title": "NOHJ MARTINEK",
+      "starts_at": "2026-12-26T17:00:00-08:00",
+      "venue": "UNDER THE SOUTHERN CROSS-AUSTRALIA",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514859",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T19:03:36.679412+00:00"
+    },
+    {
       "title": "STORE ANIMATION new d ANIMATION",
       "starts_at": "2026-12-26T17:00:00-08:00",
       "venue": ".::***** DANCE * ANIMATIONs * STORE * HUD Animation *****::.",
@@ -49881,6 +52034,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "DJ  ALLEN SQUISHY BEAR WILDER @ UNDER THE SOUTHERN CRSS",
+      "starts_at": "2026-12-26T18:00:00-08:00",
+      "venue": "UNDER THE SOUTHERN CROSS-AUSTRALIA",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514865",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T19:03:36.679412+00:00"
     },
     {
       "title": "DJ ELLIE & CORVY MAKE SENSATIONAL SATURDAY NITE MAGIC @ MUDDY’S MUSIC CAFE 6-8PM SLT",
@@ -50449,6 +52613,17 @@
       "venue_photo_checked_at": "2026-11-05T17:44:29.688869+00:00"
     },
     {
+      "title": "🔥 BIG DADDY'S SUNDAY TAKEOVER WITH DJ LILWEIN & NERI 🔥",
+      "starts_at": "2026-12-27T08:00:00-08:00",
+      "venue": "BIG DADDY'S MUSIC CLUB (PG) 17 YRS OF MUSIC & FUN IN SL",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514881",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-24T13:26:49.137686+00:00"
+    },
+    {
       "title": "!!!DJ DAPP MC NYAH!!!",
       "starts_at": "2026-12-27T10:00:00-08:00",
       "venue": "everything bimbo",
@@ -50801,13 +52976,13 @@
     {
       "title": "Open Decks - Step Up & Spin (techno / house / psytrance)",
       "starts_at": "2026-12-27T14:30:00-08:00",
-      "venue": "CueSwitch Open Stage - Live DJ, Free Stream & Beach Club",
+      "venue": "Open Stage - CueSwitch (Use Our Free Stream)",
       "category": "Live DJ",
       "description": "",
       "url": "https://secondlife.com/my/community/events/event.php?id=9511952",
       "teleport_url": null,
       "official_category": true,
-      "venue_photo_checked_at": "2026-11-30T01:29:17.996562+00:00"
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
     },
     {
       "title": "Open Mic - Live Acoustic & Electronic",
@@ -56195,6 +58370,17 @@
       "venue_photo_checked_at": "2026-12-04T08:46:41.289203+00:00"
     },
     {
+      "title": "RoseDrop Rust Live @ Hotel Chelsea",
+      "starts_at": "2027-01-01T18:00:00-08:00",
+      "venue": "Virtual Hotel Chelsea NYC - El Quijote",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9412992",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
+    },
+    {
       "title": "THE OXYGEN SHOW AT EYE CANDY MUSIC CLUB WITH DJ ED OXYGEN AND HOST SAVVY 6PM-8PM",
       "starts_at": "2027-01-01T18:00:00-08:00",
       "venue": "Eye Candy Music Club",
@@ -56626,6 +58812,17 @@
     {
       "title": "...1am slt. JPeabody live @ Alley Catz Club",
       "starts_at": "2027-01-02T01:00:00-08:00",
+      "venue": "ACC/AML Alley Catz Club https://jpeabody.org/",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9497242",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
+    },
+    {
+      "title": "...2am slt. JPeabody live @ Alley Catz Club",
+      "starts_at": "2027-01-02T02:00:00-08:00",
       "venue": "ACC/AML Alley Catz Club https://jpeabody.org/",
       "category": "Live Music",
       "description": "",
@@ -57359,6 +59556,17 @@
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
     },
     {
+      "title": "NOHJ MARTINEK",
+      "starts_at": "2027-01-02T17:00:00-08:00",
+      "venue": "UNDER THE SOUTHERN CROSS-AUSTRALIA",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514860",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T19:03:36.679412+00:00"
+    },
+    {
       "title": "🎵 AMBERLE @Hazardous Inc.",
       "starts_at": "2027-01-02T17:00:00-08:00",
       "venue": "Hazardous",
@@ -57412,6 +59620,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "DJ  ALLEN SQUISHY BEAR WILDER @ UNDER THE SOUTHERN CRSS",
+      "starts_at": "2027-01-02T18:00:00-08:00",
+      "venue": "UNDER THE SOUTHERN CROSS-AUSTRALIA",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514866",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T19:03:36.679412+00:00"
     },
     {
       "title": "DJ ELLIE & CORVY MAKE SENSATIONAL SATURDAY NITE MAGIC @ MUDDY’S MUSIC CAFE 6-8PM SLT",
@@ -57934,6 +60153,17 @@
       "venue_photo_checked_at": "2026-11-05T17:44:29.688869+00:00"
     },
     {
+      "title": "🔥 BIG DADDY'S SUNDAY TAKEOVER WITH DJ LILWEIN & NERI 🔥",
+      "starts_at": "2027-01-03T08:00:00-08:00",
+      "venue": "BIG DADDY'S MUSIC CLUB (PG) 17 YRS OF MUSIC & FUN IN SL",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514882",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-24T13:26:49.137686+00:00"
+    },
+    {
       "title": "Coming soon",
       "starts_at": "2027-01-03T09:00:00-08:00",
       "venue": "PITCH SLAPPED",
@@ -58245,13 +60475,13 @@
     {
       "title": "Open Decks - Step Up & Spin (techno / house / psytrance)",
       "starts_at": "2027-01-03T14:30:00-08:00",
-      "venue": "CueSwitch Open Stage - Live DJ, Free Stream & Beach Club",
+      "venue": "Open Stage - CueSwitch (Use Our Free Stream)",
       "category": "Live DJ",
       "description": "",
       "url": "https://secondlife.com/my/community/events/event.php?id=9511953",
       "teleport_url": null,
       "official_category": true,
-      "venue_photo_checked_at": "2026-11-30T01:29:17.996562+00:00"
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
     },
     {
       "title": "Open Mic - Live Acoustic & Electronic",
@@ -58891,6 +61121,17 @@
       "venue_photo_checked_at": "2026-11-24T13:26:49.137686+00:00"
     },
     {
+      "title": "1PM ORNY FORCELLA SINGS TODAY AT THE SHEWORTHY",
+      "starts_at": "2027-01-04T13:00:00-08:00",
+      "venue": "The Sheworthy",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514939",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
+    },
+    {
       "title": "A Peaceful Piano Escape with Pianist Saphir | Live at 1 PM SLT",
       "starts_at": "2027-01-04T13:00:00-08:00",
       "venue": "Saphir Royal Concert Hall",
@@ -58933,6 +61174,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "2PM JEFFAH SINGS TODAY AT THE SHEWORTHY",
+      "starts_at": "2027-01-04T14:00:00-08:00",
+      "venue": "The Sheworthy",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514941",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
     },
     {
       "title": "DJ Billy Quingley @ TOBY'S JUKE JOINT 2-4 PM MONDAYS!",
@@ -59723,6 +61975,28 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-24T00:02:58.331853+00:00"
+    },
+    {
+      "title": "3PM GAZ DEMURE SINGS TODAY AT THE SHEWORTHY",
+      "starts_at": "2027-01-05T15:00:00-08:00",
+      "venue": "The Sheworthy",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514942",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
+    },
+    {
+      "title": "4PM EVA FAE SINGS TODAY AT THE SHEWORTHY",
+      "starts_at": "2027-01-05T16:00:00-08:00",
+      "venue": "The Sheworthy",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514944",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
     },
     {
       "title": "DJ Khal and Host Alaska @ Cabo Swingers' Resort",
@@ -62273,6 +64547,17 @@
       "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
     },
     {
+      "title": "...2am slt. JPeabody live @ Alley Catz Club",
+      "starts_at": "2027-01-09T02:00:00-08:00",
+      "venue": "ACC/AML Alley Catz Club https://jpeabody.org/",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9497243",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
+    },
+    {
       "title": "3am. JPeabody live @ Alley Catz Club",
       "starts_at": "2027-01-09T03:00:00-08:00",
       "venue": "ACC/AML Alley Catz Club https://jpeabody.org/",
@@ -62808,6 +65093,17 @@
       "venue_photo_checked_at": "2026-11-07T15:47:26.921861+00:00"
     },
     {
+      "title": "NOHJ MARTINEK",
+      "starts_at": "2027-01-09T17:00:00-08:00",
+      "venue": "UNDER THE SOUTHERN CROSS-AUSTRALIA",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514861",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T19:03:36.679412+00:00"
+    },
+    {
       "title": "\"The Journey\" Erotic Art Exhibition",
       "starts_at": "2027-01-09T18:00:00-08:00",
       "venue": "FORBIDDEN FRUIT GALLERY",
@@ -62840,6 +65136,17 @@
       "maturity": "Unspecified",
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "DJ  ALLEN SQUISHY BEAR WILDER @ UNDER THE SOUTHERN CRSS",
+      "starts_at": "2027-01-09T18:00:00-08:00",
+      "venue": "UNDER THE SOUTHERN CROSS-AUSTRALIA",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514867",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T19:03:36.679412+00:00"
     },
     {
       "title": "DJ ELLIE & CORVY MAKE SENSATIONAL SATURDAY NITE MAGIC @ MUDDY’S MUSIC CAFE 6-8PM SLT",
@@ -63287,6 +65594,17 @@
       "venue_photo_checked_at": "2026-11-05T17:44:29.688869+00:00"
     },
     {
+      "title": "🔥 BIG DADDY'S SUNDAY TAKEOVER WITH DJ LILWEIN & NERI 🔥",
+      "starts_at": "2027-01-10T08:00:00-08:00",
+      "venue": "BIG DADDY'S MUSIC CLUB (PG) 17 YRS OF MUSIC & FUN IN SL",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514883",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-24T13:26:49.137686+00:00"
+    },
+    {
       "title": "🔥 FULLY UNCENSORED CHAOS (F.U.C.) WRESTLING 🔥",
       "starts_at": "2027-01-10T09:30:00-08:00",
       "venue": "FULLY UNCENSORED CHAOS (F.U.C.)",
@@ -63493,13 +65811,13 @@
     {
       "title": "Open Decks - Step Up & Spin (techno / house / psytrance)",
       "starts_at": "2027-01-10T14:30:00-08:00",
-      "venue": "CueSwitch Open Stage - Live DJ, Free Stream & Beach Club",
+      "venue": "Open Stage - CueSwitch (Use Our Free Stream)",
       "category": "Live DJ",
       "description": "",
       "url": "https://secondlife.com/my/community/events/event.php?id=9511954",
       "teleport_url": null,
       "official_category": true,
-      "venue_photo_checked_at": "2026-11-30T01:29:17.996562+00:00"
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
     },
     {
       "title": "Open Mic - Live Acoustic & Electronic",
@@ -66834,6 +69152,17 @@
       "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
     },
     {
+      "title": "...2am slt. JPeabody live @ Alley Catz Club",
+      "starts_at": "2027-01-16T02:00:00-08:00",
+      "venue": "ACC/AML Alley Catz Club https://jpeabody.org/",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9497244",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
+    },
+    {
       "title": "3am. JPeabody live @ Alley Catz Club",
       "starts_at": "2027-01-16T03:00:00-08:00",
       "venue": "ACC/AML Alley Catz Club https://jpeabody.org/",
@@ -67713,6 +70042,17 @@
       "venue_photo_checked_at": "2026-11-21T19:55:22.665907+00:00"
     },
     {
+      "title": "🔥 BIG DADDY'S SUNDAY TAKEOVER WITH DJ LILWEIN & NERI 🔥",
+      "starts_at": "2027-01-17T08:00:00-08:00",
+      "venue": "BIG DADDY'S MUSIC CLUB (PG) 17 YRS OF MUSIC & FUN IN SL",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514884",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-24T13:26:49.137686+00:00"
+    },
+    {
       "title": "🔥 FULLY UNCENSORED CHAOS (F.U.C.) WRESTLING 🔥",
       "starts_at": "2027-01-17T09:30:00-08:00",
       "venue": "FULLY UNCENSORED CHAOS (F.U.C.)",
@@ -67907,13 +70247,13 @@
     {
       "title": "Open Decks - Step Up & Spin (techno / house / psytrance)",
       "starts_at": "2027-01-17T14:30:00-08:00",
-      "venue": "CueSwitch Open Stage - Live DJ, Free Stream & Beach Club",
+      "venue": "Open Stage - CueSwitch (Use Our Free Stream)",
       "category": "Live DJ",
       "description": "",
       "url": "https://secondlife.com/my/community/events/event.php?id=9511955",
       "teleport_url": null,
       "official_category": true,
-      "venue_photo_checked_at": "2026-11-30T01:29:17.996562+00:00"
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
     },
     {
       "title": "Open Mic - Live Acoustic & Electronic",
@@ -70640,6 +72980,17 @@
       "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
     },
     {
+      "title": "...2am slt. JPeabody live @ Alley Catz Club",
+      "starts_at": "2027-01-23T02:00:00-08:00",
+      "venue": "ACC/AML Alley Catz Club https://jpeabody.org/",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9497245",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
+    },
+    {
       "title": "3am. JPeabody live @ Alley Catz Club",
       "starts_at": "2027-01-23T03:00:00-08:00",
       "venue": "ACC/AML Alley Catz Club https://jpeabody.org/",
@@ -71362,6 +73713,17 @@
       "venue_photo_checked_at": "2026-11-21T19:55:22.665907+00:00"
     },
     {
+      "title": "🔥 BIG DADDY'S SUNDAY TAKEOVER WITH DJ LILWEIN & NERI 🔥",
+      "starts_at": "2027-01-24T08:00:00-08:00",
+      "venue": "BIG DADDY'S MUSIC CLUB (PG) 17 YRS OF MUSIC & FUN IN SL",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514885",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-24T13:26:49.137686+00:00"
+    },
+    {
       "title": "🔥 FULLY UNCENSORED CHAOS (F.U.C.) WRESTLING 🔥",
       "starts_at": "2027-01-24T09:30:00-08:00",
       "venue": "FULLY UNCENSORED CHAOS (F.U.C.)",
@@ -71522,13 +73884,13 @@
     {
       "title": "Open Decks - Step Up & Spin (techno / house / psytrance)",
       "starts_at": "2027-01-24T14:30:00-08:00",
-      "venue": "CueSwitch Open Stage - Live DJ, Free Stream & Beach Club",
+      "venue": "Open Stage - CueSwitch (Use Our Free Stream)",
       "category": "Live DJ",
       "description": "",
       "url": "https://secondlife.com/my/community/events/event.php?id=9511956",
       "teleport_url": null,
       "official_category": true,
-      "venue_photo_checked_at": "2026-11-30T01:29:17.996562+00:00"
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
     },
     {
       "title": "Open Mic - Live Acoustic & Electronic",
@@ -73814,6 +76176,17 @@
       "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
     },
     {
+      "title": "...2am slt. JPeabody live @ Alley Catz Club",
+      "starts_at": "2027-01-30T02:00:00-08:00",
+      "venue": "ACC/AML Alley Catz Club https://jpeabody.org/",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9497246",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
+    },
+    {
       "title": "3am. JPeabody live @ Alley Catz Club",
       "starts_at": "2027-01-30T03:00:00-08:00",
       "venue": "ACC/AML Alley Catz Club https://jpeabody.org/",
@@ -74423,6 +76796,17 @@
       "venue_photo_checked_at": "2026-11-21T19:55:22.665907+00:00"
     },
     {
+      "title": "🔥 BIG DADDY'S SUNDAY TAKEOVER WITH DJ LILWEIN & NERI 🔥",
+      "starts_at": "2027-01-31T08:00:00-08:00",
+      "venue": "BIG DADDY'S MUSIC CLUB (PG) 17 YRS OF MUSIC & FUN IN SL",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514886",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-24T13:26:49.137686+00:00"
+    },
+    {
       "title": "🔥 FULLY UNCENSORED CHAOS (F.U.C.) WRESTLING 🔥",
       "starts_at": "2027-01-31T09:30:00-08:00",
       "venue": "FULLY UNCENSORED CHAOS (F.U.C.)",
@@ -74514,13 +76898,13 @@
     {
       "title": "Open Decks - Step Up & Spin (techno / house / psytrance)",
       "starts_at": "2027-01-31T14:30:00-08:00",
-      "venue": "CueSwitch Open Stage - Live DJ, Free Stream & Beach Club",
+      "venue": "Open Stage - CueSwitch (Use Our Free Stream)",
       "category": "Live DJ",
       "description": "",
       "url": "https://secondlife.com/my/community/events/event.php?id=9511957",
       "teleport_url": null,
       "official_category": true,
-      "venue_photo_checked_at": "2026-11-30T01:29:17.996562+00:00"
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
     },
     {
       "title": "Open Mic - Live Acoustic & Electronic",
@@ -76409,6 +78793,17 @@
       "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
     },
     {
+      "title": "...2am slt. JPeabody live @ Alley Catz Club",
+      "starts_at": "2027-02-06T02:00:00-08:00",
+      "venue": "ACC/AML Alley Catz Club https://jpeabody.org/",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9497247",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-05T17:10:19.385604+00:00"
+    },
+    {
       "title": "3am. JPeabody live @ Alley Catz Club",
       "starts_at": "2027-02-06T03:00:00-08:00",
       "venue": "ACC/AML Alley Catz Club https://jpeabody.org/",
@@ -76816,6 +79211,17 @@
       "venue_photo_checked_at": "2026-11-21T19:55:22.665907+00:00"
     },
     {
+      "title": "🔥 BIG DADDY'S SUNDAY TAKEOVER WITH DJ LILWEIN & NERI 🔥",
+      "starts_at": "2027-02-07T08:00:00-08:00",
+      "venue": "BIG DADDY'S MUSIC CLUB (PG) 17 YRS OF MUSIC & FUN IN SL",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514887",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-24T13:26:49.137686+00:00"
+    },
+    {
       "title": "🔥 FULLY UNCENSORED CHAOS (F.U.C.) WRESTLING 🔥",
       "starts_at": "2027-02-07T09:30:00-08:00",
       "venue": "FULLY UNCENSORED CHAOS (F.U.C.)",
@@ -76928,13 +79334,13 @@
     {
       "title": "Open Decks - Step Up & Spin (techno / house / psytrance)",
       "starts_at": "2027-02-07T14:30:00-08:00",
-      "venue": "CueSwitch Open Stage - Live DJ, Free Stream & Beach Club",
+      "venue": "Open Stage - CueSwitch (Use Our Free Stream)",
       "category": "Live DJ",
       "description": "",
       "url": "https://secondlife.com/my/community/events/event.php?id=9511958",
       "teleport_url": null,
       "official_category": true,
-      "venue_photo_checked_at": "2026-11-30T01:29:17.996562+00:00"
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
     },
     {
       "title": "Open Mic - Live Acoustic & Electronic",
@@ -78653,6 +81059,17 @@
       "venue_photo_checked_at": "2026-12-01T18:10:49.534683+00:00"
     },
     {
+      "title": "🔥 BIG DADDY'S SUNDAY TAKEOVER WITH DJ LILWEIN & NERI 🔥",
+      "starts_at": "2027-02-14T08:00:00-08:00",
+      "venue": "BIG DADDY'S MUSIC CLUB (PG) 17 YRS OF MUSIC & FUN IN SL",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514888",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-24T13:26:49.137686+00:00"
+    },
+    {
       "title": "🔥 FULLY UNCENSORED CHAOS (F.U.C.) WRESTLING 🔥",
       "starts_at": "2027-02-14T09:30:00-08:00",
       "venue": "FULLY UNCENSORED CHAOS (F.U.C.)",
@@ -78732,13 +81149,13 @@
     {
       "title": "Open Decks - Step Up & Spin (techno / house / psytrance)",
       "starts_at": "2027-02-14T14:30:00-08:00",
-      "venue": "CueSwitch Open Stage - Live DJ, Free Stream & Beach Club",
+      "venue": "Open Stage - CueSwitch (Use Our Free Stream)",
       "category": "Live DJ",
       "description": "",
       "url": "https://secondlife.com/my/community/events/event.php?id=9511959",
       "teleport_url": null,
       "official_category": true,
-      "venue_photo_checked_at": "2026-11-30T01:29:17.996562+00:00"
+      "venue_photo_checked_at": "2026-12-05T17:59:30.303386+00:00"
     },
     {
       "title": "Open Mic - Live Acoustic & Electronic",
@@ -79960,6 +82377,17 @@
       "teleport_url": null,
       "official_category": true,
       "venue_photo_checked_at": "2026-11-05T16:18:13.853808+00:00"
+    },
+    {
+      "title": "🔥 BIG DADDY'S SUNDAY TAKEOVER WITH DJ LILWEIN & NERI 🔥",
+      "starts_at": "2027-02-21T08:00:00-08:00",
+      "venue": "BIG DADDY'S MUSIC CLUB (PG) 17 YRS OF MUSIC & FUN IN SL",
+      "category": "Live DJ",
+      "description": "",
+      "url": "https://secondlife.com/my/community/events/event.php?id=9514889",
+      "teleport_url": null,
+      "official_category": true,
+      "venue_photo_checked_at": "2026-11-24T13:26:49.137686+00:00"
     },
     {
       "title": "🔥 FULLY UNCENSORED CHAOS (F.U.C.) WRESTLING 🔥",
